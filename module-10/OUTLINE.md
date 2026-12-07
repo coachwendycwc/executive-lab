@@ -38,7 +38,7 @@ Lead inclusive teams while maintaining your authentic leadership style. Addresse
 7. **QUOTE / REFLECTION** — program-voice line on authenticity/collective power.
 8. **LEADERSHIP IDENTITY** — Your authentic leadership identity: the values and voice you lead from, not a borrowed template. Code-switching has a cost; identity is the anchor.
 9. **ACTIVITY — Worksheet 1: Leadership Identity Worksheet.** Draft your leadership identity statement. 12–15 min.
-10. **LEADING AS "THE ONLY" + PSYCHOLOGICAL SAFETY** — Creating safety for your team when you don't feel safe yourself; what inclusive leadership looks like in practice.
+10. **LEADING AS "THE ONLY" + PSYCHOLOGICAL SAFETY** — Creating safety for your team when you don't feel safe or comfortable yourself; what inclusive leadership looks like in practice. "Protect the edges" defines the most "other" voice (least represented / least like the rest of the room). **TALKING-POINTS NOTE (Wendy, Dec 2026): make the "as the leader" framing explicit — you are the one building the safety, as the leader, even when you don't feel it yourself.**
 11. **ACTIVITY — Worksheet 2: Inclusive Leadership Self-Assessment.** Rate your inclusive-leadership habits, pick growth areas. 10–12 min.
 12. **COALITION POWER** — A coalition is not a network of mentors; it is allies with shared interest and real power who advocate together. Allies vs. mentors vs. sponsors.
 13. **A TOOL — The coalition map** — For each ally: shared interest + their power + the collective ask. (equation / framework)
