@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Wellness Plan | Executive Leadership Lab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1A1A1A; --accent: #2A7B8C; --accent-warm: #D4A574;
+            --text: #333333; --text-light: #666666; --text-muted: #999999;
+            --bg: #FAF8F5; --bg-warm: #F5F2ED; --border: #E5E0D8; --success: #4A9B7F;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; min-height: 100vh; }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+        header { text-align: center; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+        .logo { height: 80px; margin-bottom: 24px; }
+        .module-label { font-size: 11px; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 2.5px; margin-bottom: 12px; display: block; }
+        h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 36px; font-weight: 700; color: var(--primary); margin-bottom: 12px; }
+        .subtitle { font-size: 18px; color: var(--text-light); max-width: 660px; margin: 0 auto; }
+        .instructions { background: var(--bg-warm); border-left: 3px solid var(--accent-warm); padding: 20px 24px; margin-bottom: 40px; border-radius: 0 4px 4px 0; }
+        .instructions h3 { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; font-weight: 600; color: var(--primary); margin-bottom: 8px; }
+        .instructions p { font-size: 14px; color: var(--text-light); margin: 0; }
+        .section { background: white; border: 1px solid var(--border); border-radius: 8px; padding: 32px; margin-bottom: 24px; }
+        .section-header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+        .step-number { width: 40px; height: 40px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: white; flex-shrink: 0; }
+        .section-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; font-weight: 600; color: var(--primary); }
+        .section-description { font-size: 14px; color: var(--text-light); margin-bottom: 24px; padding-left: 56px; }
+        label { display: block; font-size: 14px; font-weight: 500; color: var(--primary); margin-bottom: 8px; }
+        textarea, input[type="text"] { width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 4px; font-family: inherit; font-size: 15px; color: var(--text); background: var(--bg); transition: border-color 0.2s, box-shadow 0.2s; resize: vertical; }
+        textarea:focus, input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(42, 123, 140, 0.1); }
+        textarea { min-height: 80px; }
+        .field-group { margin-bottom: 20px; }
+        .field-group:last-child { margin-bottom: 0; }
+        .energy-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+        .energy-row label { margin-bottom: 0; }
+        .rating-group { display: flex; gap: 8px; }
+        .rating-btn { width: 44px; height: 44px; border: 1px solid var(--border); background: white; border-radius: 6px; font-family: inherit; font-size: 16px; font-weight: 600; color: var(--text-light); cursor: pointer; transition: all 0.15s; }
+        .rating-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .rating-btn.selected { background: var(--accent); border-color: var(--accent); color: white; }
+        .scale-hint { font-size: 12px; color: var(--text-muted); }
+        .save-status { font-size: 13px; color: var(--success); display: flex; align-items: center; gap: 6px; }
+        .save-status.hidden { visibility: hidden; }
+        .button-row { display: flex; justify-content: space-between; align-items: center; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border); }
+        .btn { padding: 12px 24px; border-radius: 4px; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.2s; }
+        .btn-primary { background: var(--accent); color: white; border: none; }
+        .btn-primary:hover { background: #236a79; }
+        .btn-secondary { background: transparent; color: var(--text-light); border: 1px solid var(--border); }
+        .btn-secondary:hover { border-color: var(--text-light); }
+        footer { text-align: center; padding: 40px 24px; color: var(--text-muted); font-size: 13px; }
+        footer a { color: var(--accent); text-decoration: none; }
+        @media print { body { background: white; } .container { max-width: 100%; padding: 20px; } .button-row { display: none; } .section { border: 1px solid #ddd; break-inside: avoid; } .rating-btn { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+        @media screen and (max-width: 768px) { .container { padding: 24px 16px; } h1 { font-size: 28px; } .section { padding: 20px; } .section-description { padding-left: 0; } }
+        @media screen and (max-width: 480px) { .container { padding: 16px 12px; } .logo { height: 60px; } h1 { font-size: 24px; } .subtitle { font-size: 15px; } .rating-btn { width: 38px; height: 38px; font-size: 14px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://coachingwomenofcolor.com/logo.webp" alt="Coaching Women of Color" class="logo">
+            <span class="module-label">Module 10 &mdash; October</span>
+            <h1>Personal Wellness Plan</h1>
+            <p class="subtitle">You burn out faster when you are the one holding space for everyone else. This plan is how you protect your energy on purpose, so you lead from full and not from empty.</p>
+        </header>
+
+        <div class="instructions">
+            <h3>How to use this worksheet</h3>
+            <p>Start with an honest read on where your energy is. Then build the small, repeatable practices that keep you whole, and name the signs that tell you to slow down. Answers auto-save as you type.</p>
+        </div>
+
+        <div class="section" id="section-baseline">
+            <div class="section-header"><div class="step-number">1</div><div class="section-title">Your Honest Baseline</div></div>
+            <div class="section-description">Before you plan anything, tell the truth about where you are right now.</div>
+            <div class="field-group">
+                <div class="energy-row">
+                    <label>My energy these days is:</label>
+                    <div class="rating-group" id="energy-rating" data-field="energy">
+                        <button type="button" class="rating-btn" data-value="1">1</button>
+                        <button type="button" class="rating-btn" data-value="2">2</button>
+                        <button type="button" class="rating-btn" data-value="3">3</button>
+                        <button type="button" class="rating-btn" data-value="4">4</button>
+                        <button type="button" class="rating-btn" data-value="5">5</button>
+                    </div>
+                    <span class="scale-hint">1 = running on empty &middot; 5 = full and steady</span>
+                </div>
+            </div>
+            <div class="field-group"><label>What is draining me most right now:</label><textarea id="draining" placeholder="e.g., Back-to-back meetings with no breaks, and carrying the emotional load for my team."></textarea></div>
+        </div>
+
+        <div class="section" id="section-morning">
+            <div class="section-header"><div class="step-number">2</div><div class="section-title">Start the Day on Purpose</div></div>
+            <div class="section-description">A morning anchor that is yours, before the demands begin. Keep it small enough that you will actually do it.</div>
+            <div class="field-group"><textarea id="morning" placeholder="e.g., Ten minutes of quiet and coffee before I open my laptop or look at my phone."></textarea></div>
+        </div>
+
+        <div class="section" id="section-throughday">
+            <div class="section-header"><div class="step-number">3</div><div class="section-title">Protect Your Energy Through the Day</div></div>
+            <div class="section-description">Where will you build in real breaks, and how will you actually take lunch instead of working through it?</div>
+            <div class="field-group"><label>My breaks and boundaries during the day:</label><textarea id="throughday" placeholder="e.g., A real lunch away from my desk, and a 15-minute walk before my afternoon block."></textarea></div>
+            <div class="field-group"><label>One thing I will stop saying yes to:</label><textarea id="stopsaying" placeholder="e.g., Meetings that could be an email, and taking on work that is not mine to carry."></textarea></div>
+        </div>
+
+        <div class="section" id="section-pourback">
+            <div class="section-header"><div class="step-number">4</div><div class="section-title">Pour Back Into Yourself</div></div>
+            <div class="section-description">Rest, movement, joy, and connection. Name what refills you, not what you think should.</div>
+            <div class="field-group"><label>What genuinely restores me:</label><textarea id="pourback" placeholder="e.g., Saturday mornings with no agenda, time with my sister, and a long run."></textarea></div>
+            <div class="field-group"><label>When I will protect time for it:</label><textarea id="pourback-when" placeholder="e.g., Sunday afternoons stay mine, and I run three mornings a week."></textarea></div>
+        </div>
+
+        <div class="section" id="section-warning">
+            <div class="section-header"><div class="step-number">5</div><div class="section-title">Your Early Warning Signs</div></div>
+            <div class="section-description">How you know you are heading toward burnout, before you get there. Name it so you can catch it early.</div>
+            <div class="field-group"><textarea id="warning" placeholder="e.g., Short fuse with people I love, trouble sleeping, and dreading Mondays by Wednesday."></textarea></div>
+        </div>
+
+        <div class="section" id="section-nonnegotiable">
+            <div class="section-header"><div class="step-number">6</div><div class="section-title">Your Non-Negotiables</div></div>
+            <div class="section-description">The few things you protect no matter how busy it gets. Keep this list short and real.</div>
+            <div class="field-group"><textarea id="nonnegotiable" placeholder="e.g., Sleep before midnight, no work email after dinner, and one full day off on the weekend."></textarea></div>
+        </div>
+
+        <div class="section" id="section-commitment">
+            <div class="section-header"><div class="step-number">7</div><div class="section-title">Your Commitment</div></div>
+            <div class="section-description">One practice you will start this week. Specific and small beats ambitious and abandoned.</div>
+            <div class="field-group"><label>The one practice I am starting:</label><textarea id="commitment" placeholder="e.g., A real lunch away from my desk, every day."></textarea></div>
+            <div class="field-group"><label>Starting when (be specific, give a date):</label><input type="text" id="commitment-when" placeholder="e.g., This Monday."></div>
+        </div>
+
+        <div class="button-row">
+            <button class="btn btn-secondary" onclick="clearAll()">Clear All</button>
+            <span class="save-status hidden" id="save-status">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Auto-saved
+            </span>
+            <button class="btn btn-primary" onclick="window.print()">Print / PDF</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Executive Leadership Lab &mdash; Module 10: Inclusive Leadership</p>
+        <p><a href="https://coachingwomenofcolor.com">Coaching Women of Color&reg;</a></p>
+    </footer>
+
+    <script>
+        const STORAGE_KEY = 'cwc-personal-wellness-plan-v1';
+        function saveData() {
+            const data = {};
+            document.querySelectorAll('input[type="text"], textarea').forEach(el => { if (el.id) data[el.id] = el.value; });
+            document.querySelectorAll('.rating-group').forEach(group => {
+                const sel = group.querySelector('.rating-btn.selected');
+                if (sel) data['rating-' + group.dataset.field] = sel.dataset.value;
+            });
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            const status = document.getElementById('save-status');
+            status.classList.remove('hidden');
+            setTimeout(() => status.classList.add('hidden'), 2000);
+        }
+        function loadData() {
+            const saved = localStorage.getItem(STORAGE_KEY);
+            if (!saved) return;
+            const data = JSON.parse(saved);
+            Object.keys(data).forEach(key => {
+                if (key.startsWith('rating-')) {
+                    const field = key.replace('rating-', '');
+                    const group = document.querySelector('.rating-group[data-field="' + field + '"]');
+                    if (group) {
+                        const btn = group.querySelector('.rating-btn[data-value="' + data[key] + '"]');
+                        if (btn) btn.classList.add('selected');
+                    }
+                } else {
+                    const el = document.getElementById(key);
+                    if (el) el.value = data[key];
+                }
+            });
+        }
+        function clearAll() {
+            if (!confirm('Clear all saved data? This cannot be undone.')) return;
+            localStorage.removeItem(STORAGE_KEY);
+            document.querySelectorAll('input[type="text"], textarea').forEach(el => el.value = '');
+            document.querySelectorAll('.rating-btn.selected').forEach(btn => btn.classList.remove('selected'));
+        }
+        document.querySelectorAll('.rating-group').forEach(group => {
+            group.querySelectorAll('.rating-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    group.querySelectorAll('.rating-btn').forEach(b => b.classList.remove('selected'));
+                    btn.classList.add('selected');
+                    saveData();
+                });
+            });
+        });
+        document.addEventListener('input', saveData);
+        loadData();
+    </script>
+</body>
+</html>
