@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 10: Inclusive Leadership - Facilitator Talking Points</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7; color: #333; background: #fff;
+            padding: 40px; max-width: 900px; margin: 0 auto;
+        }
+
+        @media print {
+            body { padding: 20px; font-size: 11pt; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+            h1 { font-size: 24pt; } h2 { font-size: 16pt; } h3 { font-size: 13pt; }
+        }
+        @media screen and (max-width: 768px) {
+            body { padding: 20px; }
+            .download-bar { padding: 12px 20px; flex-direction: column; gap: 10px; }
+            .download-bar h1 { font-size: 14px; text-align: center; }
+            .spacer { height: 100px; }
+            .header h1 { font-size: 26px; } .header p { font-size: 16px; }
+            h1 { font-size: 22px; margin: 32px 0 16px; } h2 { font-size: 18px; }
+            .script-box { padding: 16px 20px; } .script-box p { font-size: 15px; }
+            .key-points { padding: 16px; } .engagement-box { padding: 14px 16px; } .checklist { padding: 16px; }
+        }
+        @media screen and (max-width: 480px) {
+            body { padding: 12px; }
+            .download-bar { padding: 10px 12px; } .download-bar h1 { font-size: 12px; }
+            .download-btn { padding: 8px 16px; font-size: 12px; }
+            .spacer { height: 90px; }
+            .header { margin-bottom: 32px; padding-bottom: 24px; } .header h1 { font-size: 22px; } .logo { height: 50px; }
+            h1 { font-size: 20px; margin: 24px 0 12px; padding-top: 16px; } h2 { font-size: 16px; margin: 24px 0 12px; } h3 { font-size: 13px; }
+            .script-box { padding: 12px 14px; } .script-box p { font-size: 14px; line-height: 1.6; }
+            .time-badge { font-size: 11px; padding: 3px 10px; }
+        }
+
+        .download-bar { position: fixed; top: 0; left: 0; right: 0; background: #1A1A1A; color: #fff; padding: 16px 40px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; }
+        .download-bar h1 { font-size: 18px; font-weight: 600; }
+        .download-btn { background: #2A7B8C; color: #fff; border: none; padding: 10px 24px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; }
+        .download-btn:hover { background: #236573; }
+        .spacer { height: 80px; }
+
+        .header { text-align: center; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 3px solid #1A1A1A; }
+        .logo { height: 60px; margin-bottom: 24px; }
+        .header h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 32px; color: #1A1A1A; margin-bottom: 8px; }
+        .header p { font-size: 18px; color: #666; }
+
+        h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; color: #1A1A1A; margin: 40px 0 8px; }
+        h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: #2A7B8C; margin: 20px 0 8px; }
+
+        .time-badge { display: inline-block; background: #2A7B8C; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+
+        .script-box { background: #FAF8F5; border-left: 4px solid #D4A574; padding: 24px 28px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+        .script-box p { margin-bottom: 16px; line-height: 1.8; }
+        .script-box p:last-child { margin-bottom: 0; }
+
+        .key-points { background: #f5f5f5; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .key-points ul { margin-left: 20px; }
+        .key-points li { margin-bottom: 8px; }
+
+        .example-box { background: #EEF6F1; border: 1px solid #4A9B7F; padding: 16px 20px; margin: 16px 0; border-radius: 6px; font-size: 15px; }
+        .example-box strong { color: #2E7D57; }
+        .example-box .ex-label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #2E7D57; margin-bottom: 8px; }
+
+        .engagement-box { background: #E8F4F6; border: 1px solid #2A7B8C; padding: 16px 20px; margin: 16px 0; border-radius: 6px; }
+        .engagement-box strong { color: #2A7B8C; }
+
+        .woc-note { background: #F3E5F5; border-left: 4px solid #9C27B0; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .woc-note strong { color: #7B1FA2; }
+
+        .delivery-note { background: #FFF9F0; border-left: 4px solid #D4A574; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .delivery-note strong { color: #B8893F; }
+
+        .checklist { background: #FFF9F5; border: 1px solid #D4A574; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .checklist ul { list-style: none; margin: 0; }
+        .checklist li { padding: 8px 0; padding-left: 28px; position: relative; border-bottom: 1px solid #F0EBE5; }
+        .checklist li:last-child { border-bottom: none; }
+        .checklist li::before { content: '\2610'; position: absolute; left: 0; color: #D4A574; font-size: 18px; }
+
+        .footer { margin-top: 60px; padding-top: 32px; border-top: 2px solid #E5E0D8; text-align: center; font-size: 13px; color: #999; }
+        .footer p { margin-bottom: 4px; }
+    </style>
+</head>
+<body>
+    <div class="download-bar no-print">
+        <h1>Module 10 Talking Points - Detailed Script</h1>
+        <button class="download-btn" onclick="window.print()">Download / Print PDF</button>
+    </div>
+
+    <div class="spacer no-print"></div>
+
+    <div class="header">
+        <img src="https://coachingwomenofcolor.com/logo.webp" alt="CWC" class="logo">
+        <h1>Module 10: Inclusive Leadership</h1>
+        <p>Lead Authentically &amp; Build Your Coalition</p>
+        <p style="font-size: 14px; margin-top: 12px; color: #999;">Detailed Script for Recorded Module &middot; 23-Slide Deck &middot; Lane: Leadership + Culture</p>
+    </div>
+
+    <h1>Pre-Recording Checklist</h1>
+    <div class="checklist">
+        <ul>
+            <li>Screen share tested with the slide deck open and full-screen</li>
+            <li>All six worksheets uploaded to the platform:
+                <ul style="margin-top: 8px; margin-left: 20px; list-style: disc;">
+                    <li>Leadership Identity Worksheet</li>
+                    <li>Inclusive Leadership Self-Assessment</li>
+                    <li>Coalition Mapping Exercise</li>
+                    <li>Difficult Conversation Prep Template (SBIDR)</li>
+                    <li>Support Ecosystem Blueprint</li>
+                    <li>Personal Wellness Plan</li>
+                </ul>
+            </li>
+            <li>One of your own stories ready: a time you led as "the only," or a coalition that moved something</li>
+            <li>Quiet recording environment with good lighting</li>
+            <li>Water and notes within reach</li>
+            <li>Timer ready for the five activity sections (to guide pacing)</li>
+        </ul>
+    </div>
+
+    <!-- ==================== SLIDE 1 ==================== -->
+    <h1>Slide 1: Inclusive Leadership, Lead Authentically &amp; Build Your Coalition</h1>
+    <div class="time-badge">2&ndash;3 minutes</div>
+    <h3>Opening Script</h3>
+    <div class="script-box">
+        <p>&ldquo;Welcome back to the Executive Leadership Lab. This is Module 10, and this month we turn the skill you have been building outward. Last month you learned to tell the story of your own work. This month you use your voice to lead others, and to build power that no single career can reach on its own.&rdquo;</p>
+        <p>&ldquo;Here is the premise on the screen: you were not hired to be a quieter version of someone else. You can lead as yourself, and you can build a coalition so you are not carrying the weight alone. Those two things, authentic leadership and collective power, are what we build this month.&rdquo;</p>
+        <p>&ldquo;Let's get into it.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Warm, grounded open, no data. Set the tone that this month is both personal (who you are as a leader) and strategic (coalition power). If you have a short story of leading as "the only," tell them you will share it along the way.</div>
+
+    <!-- ==================== SLIDE 2 ==================== -->
+    <h1>Slide 2: Leading as "the Only" Is Its Own Weight</h1>
+    <div class="time-badge">4&ndash;5 minutes</div>
+    <h3>Framing Why This Matters</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me name something that rarely shows up in a job description. If you are often the only one like you in the room, you are doing a second job on top of your actual job. Reading the room, managing how you come across, carrying what it means to represent more than yourself. That is real labor, and most people around you never see it.&rdquo;</p>
+        <p>&ldquo;And here is the second truth: even when you carry all of that well, going it alone has a ceiling. There is only so far effort by one person can move a system that was not built with you in mind.&rdquo;</p>
+        <p>&ldquo;So this month you do two things at once. You lead from who you actually are, instead of an exhausting performance. And you build a coalition, so you are not carrying it by yourself. Authentic, and not alone. That is the whole month.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Keep this validating, not heavy. You are naming a weight participants recognize, and immediately pointing to the way through. No statistics; this is lived reality, named plainly.</div>
+
+    <!-- ==================== SLIDE 3 ==================== -->
+    <h1>Slide 3: What You'll Gain</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>Walking the Five Outcomes</h3>
+    <div class="script-box">
+        <p>&ldquo;Five things this month, and every one is tied to a worksheet you will actually fill in.&rdquo;</p>
+        <p>&ldquo;<strong>One: a leadership identity.</strong> The values and the voice you lead from, so you stop borrowing someone else's template. <strong>Two: an honest self-read</strong> of your inclusive-leadership habits, and the two you most want to grow. <strong>Three: a coalition map,</strong> three to five allies whose shared interests and influence can actually drive change together.&rdquo;</p>
+        <p>&ldquo;<strong>Four: a support ecosystem</strong> that keeps you whole while you lead and mentor others. And <strong>five: a personal wellness plan,</strong> so you protect your own energy on purpose and never lead from empty.&rdquo;</p>
+        <p>&ldquo;Notice the shape of that list. The first three are about leading well. The last two are about lasting. Both matter, because a leader running on empty does not get to lead for long.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 4 ==================== -->
+    <h1>Slide 4: You Don't Have to Choose Between Being Yourself and Leading Well</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Central Shift</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the core idea the whole month rests on. A lot of us were handed an old script: shrink, code-switch, armor up, and maybe then you will be taken seriously. That script is exhausting, and it is wrong.&rdquo;</p>
+        <p>&ldquo;Inclusive leadership says the opposite. Your authentic voice, paired with collective power, is not a liability to manage. It is the leadership. The thing that makes you different in the room is often exactly what lets you see what others miss and lead in a way they cannot.&rdquo;</p>
+        <p>&ldquo;Two things make it work together, and they are on the screen: leading authentically, and building coalition. We take them one at a time this month, and then we put them back together.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 5 ==================== -->
+    <h1>Slide 5: Two Moves, Lead Authentically and Build Coalition</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Framework</h3>
+    <div class="script-box">
+        <p>&ldquo;Look at the equation on the screen, because it is the map for the month. Inclusive leadership is two moves added together.&rdquo;</p>
+        <p>&ldquo;<strong>Lead authentically.</strong> That is identity, voice, and safety: knowing who you are, speaking in your own register, and creating a room where people can be honest. <strong>Build coalition.</strong> That is allies and collective advocacy: the shared power that moves what one person cannot.&rdquo;</p>
+        <p>&ldquo;And hear why it has to be both. Authenticity without coalition is lonely; you are very much yourself, and very much alone. Coalition without authenticity is just politics; you have power, but you have lost the plot of who you are. Put them together and you move rooms. That is the equation.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 6 ==================== -->
+    <h1>Slide 6: Individual Advancement Has a Ceiling</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Why Coalition, Not Just Hustle</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me make the case for coalition directly, because many of us were raised on individual excellence as the whole strategy. Work hard, get promoted, repeat. That strategy is good, and it has a ceiling.&rdquo;</p>
+        <p>&ldquo;You can be the most prepared, most promoted person in the building and still hit a wall that no single career can break, because the wall is structural, not personal. Coalitions move systems that individuals cannot. A group with a shared interest and real power changes the rule; one person just learns to live with it.&rdquo;</p>
+        <p>&ldquo;And there is a quieter gift in coalition. It is how &lsquo;the only&rsquo; stops being alone. Shared risk, shared voice, shared wins. You stop being the single person raising the hard point, and you become part of a group the room has to reckon with.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 7 ==================== -->
+    <h1>Slide 7: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat to Let It Land</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me read the line on the screen, and then give you a moment.&rdquo;</p>
+        <p>&ldquo;You were not hired to be a quieter version of someone else. Your authentic voice, backed by a coalition, is the point.&rdquo;</p>
+        <p>&ldquo;Pause the video if you want to. Think about where you have been making yourself quieter to fit in, and what it has cost you. Just hold that. We are about to build the alternative.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 8 ==================== -->
+    <h1>Slide 8: Lead From Who You Actually Are</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Defining Leadership Identity, and Naming Code-Switching</h3>
+    <div class="script-box">
+        <p>&ldquo;First move: leading authentically. Your leadership identity is the set of values and the voice you lead from. Not the template you inherited from the last person in the role, and not a performance you keep up until you are exhausted.&rdquo;</p>
+        <p>&ldquo;Let me define a term we will use all month, because it matters here. Code-switching is adjusting how you speak, dress, or carry yourself to fit a dominant norm. We all do some of it, and some of it is just professionalism. But doing it constantly, editing yourself all day so you register as acceptable, has a real cost over time. It is tiring, and it can slowly blur your sense of your own voice.&rdquo;</p>
+        <p>&ldquo;A clear leadership identity is the anchor. It is what lets you flex when you choose to, without losing yourself in the process. You decide where you adapt and where you hold, from a steady center instead of from fear.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 9 ==================== -->
+    <h1>Slide 9: Activity, Define Your Leadership Identity</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 1: Leadership Identity Worksheet</h3>
+    <div class="script-box">
+        <p>&ldquo;Time to make this real. Open the Leadership Identity Worksheet. Pause the video and actually do this; do not just watch me.&rdquo;</p>
+        <p>&ldquo;You will work toward one leadership identity statement: the values, strengths, and voice you want to lead from. Do not reach for words that sound impressive. Reach for words that are true, the ones that describe you on your best, most grounded day. That statement becomes your anchor for every other tool this month.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> What is one value you have been leading from quietly that you have never actually named out loud? Name it in your statement.</div>
+
+    <!-- ==================== SLIDE 10 ==================== -->
+    <h1>Slide 10: Creating Safety When You Don't Feel Safe</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>The Hard Part, Led From the Front</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the hard part of inclusive leadership, and I want to say it plainly. As the leader, you are the one asked to make the room safe: safe for your team to speak, to disagree, to belong. And often you are asked to build that safety in rooms where you do not feel safe or comfortable yourself.&rdquo;</p>
+        <p>&ldquo;Sit with that for a second, because it is a lot. You are the one holding the door open, as the leader, even when no one held it for you. That is not a glitch; for many of us it is the actual assignment. And you can do it on purpose instead of by accident. Look at the three moves.&rdquo;</p>
+        <p>&ldquo;<strong>Name the norm.</strong> Say out loud what makes it safe to disagree here, so people are not guessing. <strong>Model the risk.</strong> Go first: admit a mistake, invite the hard question, show them it is survivable. <strong>Protect the edges.</strong> Make room for the quietest person, and for the most &lsquo;other&rsquo; voice, meaning the one least represented or least like the rest of the room. That person usually sees something the center cannot.&rdquo;</p>
+        <p>&ldquo;And hold both halves of the last line on the screen: you lead for your team's safety, and you are allowed to advocate for your own. Both are part of the job, as the leader. You do not have to earn your own safety by giving everyone else theirs first.&rdquo;</p>
+    </div>
+    <div class="woc-note"><strong>WOC Context:</strong> This is the emotional center of the module. Keep the &ldquo;as the leader&rdquo; framing explicit: participants are building safety from the front, often without having been given it. Validate the weight, then hand them the three concrete moves so it feels doable, not just heavy. No statistics on this slide.</div>
+
+    <!-- ==================== SLIDE 11 ==================== -->
+    <h1>Slide 11: Activity, Assess Your Inclusive Leadership</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 2: Inclusive Leadership Self-Assessment</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Inclusive Leadership Self-Assessment. You will rate how you currently show up across the habits of inclusive leadership, the ones we just talked through and a few more.&rdquo;</p>
+        <p>&ldquo;Score yourself honestly, not generously. This is a mirror, not a report card, and no one else sees it. When you are done, pick just two areas to grow. Not all of them, two. Depth beats a long list you will never act on. Those two become your focus for the quarter.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 12 ==================== -->
+    <h1>Slide 12: A Coalition Is Not a Network of Mentors</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Teaching the Distinction</h3>
+    <div class="script-box">
+        <p>&ldquo;Now the second move: coalition. And I want to clear up a common mix-up, because people use these three words as if they are the same. They are not. Look at the three cards.&rdquo;</p>
+        <p>&ldquo;A <strong>mentor advises you.</strong> They give perspective and guidance; they help you think. A <strong>sponsor advocates for you.</strong> They spend their own capital on your advancement, often when you are not in the room. A <strong>coalition moves with you.</strong> That is allies with a shared interest and real power, advocating together for a change that helps all of them.&rdquo;</p>
+        <p>&ldquo;Back in June you built your board of advisors, the people who back you. A coalition is the next move: from people who back you, to people who move with you. Mentors help you rise. A coalition helps you change the thing that needed rising around in the first place.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> If participants were not in the June module, the point still stands alone: advisors back you, a coalition moves with you. Keep the three roles crisp; this distinction is the backbone of the next two slides.</div>
+
+    <!-- ==================== SLIDE 13 ==================== -->
+    <h1>Slide 13: What Makes an Ally a Coalition</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>The Coalition Equation</h3>
+    <div class="script-box">
+        <p>&ldquo;So how do you know when you actually have a coalition, and not just people who are friendly to you? Look at the equation: shared interest, plus their power, plus a collective ask.&rdquo;</p>
+        <p>&ldquo;An ally who likes you is lovely, and it is not yet a coalition. The coalition forms when three things line up. There is a <strong>shared interest,</strong> something you both actually want, so you are not asking for a favor. There is <strong>real power,</strong> each person brings something that can move the outcome. And there is <strong>a specific collective ask,</strong> a concrete change you are pursuing together, not a vague good intention.&rdquo;</p>
+        <p>&ldquo;When you catch yourself saying &lsquo;they are on my side,&rsquo; push one step further: what do we both want, what can each of us move, and what exactly are we asking for. That is the difference between a warm relationship and a coalition.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 14 ==================== -->
+    <h1>Slide 14: Activity, Map Your Coalition</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 3: Coalition Mapping Exercise</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Coalition Mapping Exercise. You will name three to five allies, and for each one write the interest you share, the power they hold, and the change you could pursue together.&rdquo;</p>
+        <p>&ldquo;One instruction as you go: be specific about power. &lsquo;She is senior&rsquo; is vague. &lsquo;She controls the budget for that project&rsquo; is power you can actually use. The more precise you are about what each person can move, the more real your coalition becomes on the page.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 15 ==================== -->
+    <h1>Slide 15: The Conversations Inclusive Leaders Don't Avoid</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Teaching the SBIDR Frame</h3>
+    <div class="script-box">
+        <p>&ldquo;Leading inclusively means you will have to name things other people step around. Bias in a decision. A teammate getting talked over. A line of your own that got crossed. Avoiding those conversations feels safer in the moment, and it quietly erodes the trust you are trying to build.&rdquo;</p>
+        <p>&ldquo;So here is a frame that keeps you clear and grounded instead of flooded: SBIDR. Four beats, on the screen.&rdquo;</p>
+        <p>&ldquo;<strong>Situation.</strong> Name the specific situation, when and where it happened. Not &lsquo;you always,&rsquo; but &lsquo;in Tuesday's review.&rsquo; <strong>Behavior.</strong> Describe the specific behavior you observed, not the person. What a camera would have caught, not your judgment of their character. <strong>Impact.</strong> Name the effect it had, on you, the team, or the work. <strong>Desired Result.</strong> State clearly what you want to happen going forward. Specific and doable.&rdquo;</p>
+        <p>&ldquo;Situation, Behavior, Impact, Desired Result. It keeps the conversation about something concrete you can both look at, instead of a fight about who someone is.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Walk the four letters slowly; this frame is the whole worksheet that follows. If you have a quick, low-stakes example of your own, run it through S-B-I-DR out loud so they hear the shape before they try it.</div>
+
+    <!-- ==================== SLIDE 16 ==================== -->
+    <h1>Slide 16: Activity, Prep a Real Conversation</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 4: Difficult Conversation Prep Template</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Difficult Conversation Prep Template. Choose one conversation you have actually been avoiding, a real one, and prepare it start to finish.&rdquo;</p>
+        <p>&ldquo;You will build the first four boxes with SBIDR: Situation, Behavior, Impact, Desired Result. Then the worksheet takes you further, into your opening line, how you will stay grounded if they get defensive, and your own boundary and timing. By the end you will have a conversation you could actually walk into this week.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> You do not have to share the conversation itself. If you are willing, share one word for how it feels to finally have it prepped instead of looming.</div>
+
+    <!-- ==================== SLIDE 17 ==================== -->
+    <h1>Slide 17: Leading Inclusively as a Woman of Color</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Naming the Realities and the Moves</h3>
+    <div class="script-box">
+        <p>&ldquo;I want to speak directly to the specific version of this that we live, and then straight to what we do about it. Two columns on the screen: the realities, and the moves.&rdquo;</p>
+        <p>&ldquo;The <strong>realities.</strong> Code-switching all day is exhausting, and over time it can blur your own voice. You are often leading while &lsquo;other,&rsquo; building safety you were not always given. And individual advancement has limits; the system rarely bends for one person, however excellent.&rdquo;</p>
+        <p>&ldquo;Now the <strong>moves,</strong> because we do not stop at naming the weight. Protect your authentic voice, and choose on purpose where you flex and where you hold. Build collective power, so a coalition shares the weight and the risk with you. And lead the way you needed someone to lead for you, and bring others up as you go. That last one is how the ceiling actually moves: not one of us climbing, but a group changing the climb.&rdquo;</p>
+    </div>
+    <div class="woc-note"><strong>WOC Context:</strong> Strengths-based and structural. The realities are named honestly, but the weight sits on the system, not on the participant. Keep the energy on the moves, which are within their control. No statistics on this slide.</div>
+
+    <!-- ==================== SLIDE 18 ==================== -->
+    <h1>Slide 18: Mentor the Next Generation Without Burning Out</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Building the Support Ecosystem</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is a trap that catches generous leaders, and women of color especially. You get over-asked: to mentor, to support, to represent, to be on every panel and every committee. The generosity is beautiful. Doing it without a support structure of your own is how you end up depleted.&rdquo;</p>
+        <p>&ldquo;So let's build the structure. Three parts, on the cards. <strong>Mentors and peers:</strong> people who pour back into you, not only out of you. <strong>Restorers:</strong> the relationships and practices that refill your energy, outside of work entirely. <strong>Sponsors:</strong> people spending their capital on your advancement, so that mentoring others is not your only lane while no one advocates for you.&rdquo;</p>
+        <p>&ldquo;And hear the line on the screen, because it leads straight into the next slide: you cannot keep lifting others from an empty place. As you build your support ecosystem, build a wellness practice for yourself too. Both are how you stay whole while you lead.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 19 ==================== -->
+    <h1>Slide 19: Activity, Build Your Support Ecosystem</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 5: Support Ecosystem Blueprint</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Support Ecosystem Blueprint. Map who and what keeps you resourced across those categories: your mentors and peers, your restorers, your sponsors.&rdquo;</p>
+        <p>&ldquo;Then do the honest part: name one gap. Most of us find we are rich in one column and thin in another, often strong on people we support and thin on people who sponsor us. Pick one gap and name one concrete step to fill it this quarter. A name, a conversation, a request. One step.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 20 ==================== -->
+    <h1>Slide 20: Build a Wellness Practice</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Teaching Wellness as Part of Leading</h3>
+    <div class="script-box">
+        <p>&ldquo;Let's stay on this, because it is the piece that gets dropped first and matters most. We tend to burn out faster, and a big reason is that we are the ones holding space for everyone else. You are the safe person, the mentor, the one who represents. All of that is real work, and it draws down your energy whether or not anyone notices.&rdquo;</p>
+        <p>&ldquo;So I want to reframe wellness. It is not indulgent, and it is not a reward you earn after you have taken care of everyone else. It is how you keep showing up as the leader. Look at the three pieces.&rdquo;</p>
+        <p>&ldquo;<strong>Start on purpose.</strong> A morning routine that is yours, before the demands begin, even ten minutes. <strong>Protect your energy.</strong> Real breaks through the day, and actually take lunch instead of working through it. <strong>Pour back in.</strong> Rest, movement, and joy, the things that refill you, so you are not running on empty.&rdquo;</p>
+        <p>&ldquo;This is not vague self-care. It is a plan, and you are going to build yours in the next worksheet.&rdquo;</p>
+    </div>
+    <div class="woc-note"><strong>WOC Context:</strong> Frame wellness as sustainability and leadership, not luxury. The honest point is that holding space for others is depleting; protecting your own energy is how you keep leading. Permission-giving tone, no guilt.</div>
+
+    <!-- ==================== SLIDE 21 ==================== -->
+    <h1>Slide 21: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat Before the Close</h3>
+    <div class="script-box">
+        <p>&ldquo;Before we pull it together, the words on the screen.&rdquo;</p>
+        <p>&ldquo;Leading while &lsquo;other&rsquo; is heavier work. You do not have to carry it alone, and you were never meant to.&rdquo;</p>
+        <p>&ldquo;Pause here if you want to. If the weight of this month felt familiar, let that last line be the one you keep. The answer to the weight is not to carry it better. It is to stop carrying it alone, which is the whole point of a coalition and a support ecosystem.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 22 ==================== -->
+    <h1>Slide 22: Key Takeaways</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>What to Remember</h3>
+    <div class="script-box">
+        <p>&ldquo;Six things to carry with you. <strong>One: authentic beats borrowed.</strong> Lead from your values and voice, not a template. <strong>Two: safety is something you build,</strong> for your team, and you advocate for your own. <strong>Three: a coalition moves what one person can't,</strong> when shared interest, real power, and a collective ask line up.&rdquo;</p>
+        <p>&ldquo;<strong>Four: hard conversations, held well, build trust.</strong> Use the SBIDR frame so you stay grounded. <strong>Five: you need a support ecosystem,</strong> so you stay resourced enough to lead and lift others. And <strong>six: you cannot pour from empty.</strong> A wellness practice is part of leading, not a reward for it.&rdquo;</p>
+        <p>&ldquo;Every one of those maps to a worksheet you now have in hand. The work is right in front of you.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 23 ==================== -->
+    <h1>Slide 23: Homework &amp; Close, Lead as Yourself, Build Your Coalition</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>Assigning the Work and Closing</h3>
+    <div class="script-box">
+        <p>&ldquo;Your homework, five parts. Complete all six worksheets: Leadership Identity, the Inclusive Leadership Self-Assessment, your Coalition Map, the Difficult Conversation Prep, the Support Ecosystem Blueprint, and your Personal Wellness Plan. Have one real coalition conversation with an ally about a shared aim. Prep and hold one difficult conversation, the one you have been avoiding. Embody your leadership identity statement, which means live it in the work you do, not just on paper. And start your wellness practice, so you are protecting your energy and leading from full.&rdquo;</p>
+        <p>&ldquo;And here is where we are headed. Leading as &lsquo;the only&rsquo; can stir self-doubt, even in strong leaders, even in you. Next month, in November, we rebuild confidence on evidence, not affirmations. This month you learned to lead as yourself and move a room together. Next month we make sure the voice in your own head is on your side too. Lead as yourself. Build your coalition. I will see you next time.&rdquo;</p>
+    </div>
+
+    <div class="key-points">
+        <strong>Module at a glance:</strong>
+        <ul>
+            <li>Lane: Leadership + Culture</li>
+            <li>Anchor tools: Leadership Identity Worksheet &middot; Inclusive Leadership Self-Assessment &middot; Coalition Mapping Exercise &middot; Difficult Conversation Prep Template (SBIDR) &middot; Support Ecosystem Blueprint &middot; Personal Wellness Plan</li>
+            <li>Participant deliverable: a leadership identity statement, a coalition map of 3 to 5 allies, a support ecosystem blueprint, and a personal wellness plan</li>
+            <li>No statistics are used in this module; every slide is framework and teaching.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Module 10: Inclusive Leadership, Lead Authentically &amp; Build Your Coalition &middot; Executive Leadership Lab</p>
+        <p>Coaching Women of Color&reg; | coachingwomenofcolor.com | wendy@coachingwomenofcolor.com</p>
+        <p>Confidential, For Facilitator Use Only</p>
+    </div>
+</body>
+</html>
