@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 11: Evidence-Based Confidence - Facilitator Talking Points</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7; color: #333; background: #fff;
+            padding: 40px; max-width: 900px; margin: 0 auto;
+        }
+
+        @media print {
+            body { padding: 20px; font-size: 11pt; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+            h1 { font-size: 24pt; } h2 { font-size: 16pt; } h3 { font-size: 13pt; }
+        }
+        @media screen and (max-width: 768px) {
+            body { padding: 20px; }
+            .download-bar { padding: 12px 20px; flex-direction: column; gap: 10px; }
+            .download-bar h1 { font-size: 14px; text-align: center; }
+            .spacer { height: 100px; }
+            .header h1 { font-size: 26px; } .header p { font-size: 16px; }
+            h1 { font-size: 22px; margin: 32px 0 16px; } h2 { font-size: 18px; }
+            .script-box { padding: 16px 20px; } .script-box p { font-size: 15px; }
+            .key-points { padding: 16px; } .engagement-box { padding: 14px 16px; } .checklist { padding: 16px; }
+        }
+        @media screen and (max-width: 480px) {
+            body { padding: 12px; }
+            .download-bar { padding: 10px 12px; } .download-bar h1 { font-size: 12px; }
+            .download-btn { padding: 8px 16px; font-size: 12px; }
+            .spacer { height: 90px; }
+            .header { margin-bottom: 32px; padding-bottom: 24px; } .header h1 { font-size: 22px; } .logo { height: 50px; }
+            h1 { font-size: 20px; margin: 24px 0 12px; padding-top: 16px; } h2 { font-size: 16px; } h3 { font-size: 13px; }
+            .script-box { padding: 12px 14px; } .script-box p { font-size: 14px; line-height: 1.6; }
+            .time-badge { font-size: 11px; padding: 3px 10px; }
+        }
+
+        .download-bar { position: fixed; top: 0; left: 0; right: 0; background: #1A1A1A; color: #fff; padding: 16px 40px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; }
+        .download-bar h1 { font-size: 18px; font-weight: 600; }
+        .download-btn { background: #2A7B8C; color: #fff; border: none; padding: 10px 24px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; }
+        .download-btn:hover { background: #236573; }
+        .spacer { height: 80px; }
+
+        .header { text-align: center; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 3px solid #1A1A1A; }
+        .logo { height: 60px; margin-bottom: 24px; }
+        .header h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 32px; color: #1A1A1A; margin-bottom: 8px; }
+        .header p { font-size: 18px; color: #666; }
+
+        h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; color: #1A1A1A; margin: 40px 0 8px; }
+        h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: #2A7B8C; margin: 20px 0 8px; }
+
+        .time-badge { display: inline-block; background: #2A7B8C; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+
+        .script-box { background: #FAF8F5; border-left: 4px solid #D4A574; padding: 24px 28px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+        .script-box p { margin-bottom: 16px; line-height: 1.8; }
+        .script-box p:last-child { margin-bottom: 0; }
+
+        .key-points { background: #f5f5f5; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .key-points ul { margin-left: 20px; }
+        .key-points li { margin-bottom: 8px; }
+
+        .example-box { background: #EEF6F1; border: 1px solid #4A9B7F; padding: 16px 20px; margin: 16px 0; border-radius: 6px; font-size: 15px; }
+        .example-box strong { color: #2E7D57; }
+        .example-box .ex-label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #2E7D57; margin-bottom: 8px; }
+
+        .engagement-box { background: #E8F4F6; border: 1px solid #2A7B8C; padding: 16px 20px; margin: 16px 0; border-radius: 6px; }
+        .engagement-box strong { color: #2A7B8C; }
+
+        .woc-note { background: #F3E5F5; border-left: 4px solid #9C27B0; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .woc-note strong { color: #7B1FA2; }
+
+        .delivery-note { background: #FFF9F0; border-left: 4px solid #D4A574; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .delivery-note strong { color: #B8893F; }
+
+        .checklist { background: #FFF9F5; border: 1px solid #D4A574; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .checklist ul { list-style: none; margin: 0; }
+        .checklist li { padding: 8px 0; padding-left: 28px; position: relative; border-bottom: 1px solid #F0EBE5; }
+        .checklist li:last-child { border-bottom: none; }
+        .checklist li::before { content: '\2610'; position: absolute; left: 0; color: #D4A574; font-size: 18px; }
+
+        .footer { margin-top: 60px; padding-top: 32px; border-top: 2px solid #E5E0D8; text-align: center; font-size: 13px; color: #999; }
+        .footer p { margin-bottom: 4px; }
+    </style>
+</head>
+<body>
+    <div class="download-bar no-print">
+        <h1>Module 11 Talking Points - Detailed Script</h1>
+        <button class="download-btn" onclick="window.print()">Download / Print PDF</button>
+    </div>
+
+    <div class="spacer no-print"></div>
+
+    <div class="header">
+        <img src="https://coachingwomenofcolor.com/logo.webp" alt="CWC" class="logo">
+        <h1>Module 11: Evidence-Based Confidence</h1>
+        <p>From Self-Doubt to Self-Trust</p>
+        <p style="font-size: 14px; margin-top: 12px; color: #999;">Detailed Script for Recorded Module &middot; 23-Slide Deck &middot; Lane: Sustainability</p>
+    </div>
+
+    <h1>Pre-Recording Checklist</h1>
+    <div class="checklist">
+        <ul>
+            <li>Screen share tested with the slide deck open and full-screen</li>
+            <li>All five worksheets uploaded to the platform:
+                <ul style="margin-top: 8px; margin-left: 20px; list-style: disc;">
+                    <li>Imposter Syndrome Self-Assessment</li>
+                    <li>Evidence File Template</li>
+                    <li>Reframing Worksheet</li>
+                    <li>Evidence-Based Affirmations Builder</li>
+                    <li>Daily Confidence Practice Guide</li>
+                </ul>
+            </li>
+            <li>One of your own proof points ready to share: a hard thing you were sure you couldn't do, and did</li>
+            <li>Quiet recording environment with good lighting</li>
+            <li>Water and notes within reach</li>
+            <li>Timer ready for the five activity sections (to guide pacing)</li>
+        </ul>
+    </div>
+
+    <!-- ==================== SLIDE 1 ==================== -->
+    <h1>Slide 1: Evidence-Based Confidence, From Self-Doubt to Self-Trust</h1>
+    <div class="time-badge">2&ndash;3 minutes</div>
+    <h3>Opening Script</h3>
+    <div class="script-box">
+        <p>&ldquo;Welcome back to the Executive Leadership Lab. This is Module 11. Last month you learned to lead as yourself and build a coalition. And here is the honest thing: stepping into that kind of leadership often wakes up the voice that says, who am I to be doing this. So this month we work on confidence directly.&rdquo;</p>
+        <p>&ldquo;But not the kind on a motivational poster. We are going to build confidence on evidence you can point to, not on hype that fades the first hard week. Confidence you can actually trust, because it is backed by proof.&rdquo;</p>
+        <p>&ldquo;This is quieter, more cognitive work than some of our other months. Stay with it. By the end you will have a tool that answers self-doubt with facts.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Warm, steady, honest open. Name that this is inner work, which can feel more vulnerable than strategy. No data. Set the frame early: evidence over affirmations.</div>
+
+    <!-- ==================== SLIDE 2 ==================== -->
+    <h1>Slide 2: Self-Doubt Gets Loudest Right After You Grow</h1>
+    <div class="time-badge">4&ndash;5 minutes</div>
+    <h3>Framing Why This Matters</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me name something that trips up a lot of capable people. Self-doubt does not show up because you are failing. It shows up loudest right after you grow. The new title. The bigger room. The stretch project. That is exactly when the voice gets loud.&rdquo;</p>
+        <p>&ldquo;So if you have been feeling it more lately, read that as a sign you are stretching, not a sign you are a fraud. The doubt is a shadow your growth casts. It is normal, and it is workable.&rdquo;</p>
+        <p>&ldquo;Here is why the method matters. Confidence built on hype crashes the first hard week, because there is nothing underneath it. Confidence built on evidence holds, because you can go back and check it. This month you build the kind that lasts.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Normalize hard. The reframe that doubt follows growth is the emotional hook of the whole module. Say it with conviction, not as a throwaway.</div>
+
+    <!-- ==================== SLIDE 3 ==================== -->
+    <h1>Slide 3: What You'll Gain</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>Walking the Five Outcomes</h3>
+    <div class="script-box">
+        <p>&ldquo;Five things this month, each tied to a worksheet you will actually fill in.&rdquo;</p>
+        <p>&ldquo;<strong>One: a read on your self-doubt.</strong> You will see your own imposter patterns and what sets them off, so they stop blindsiding you. <strong>Two: an Evidence File,</strong> a running record of proof you can open the moment doubt shows up. <strong>Three: a reframing skill,</strong> so you can catch a distorted thought and rewrite it against the evidence, on the spot.&rdquo;</p>
+        <p>&ldquo;<strong>Four: affirmations you can actually believe,</strong> anchored to proof instead of wishful thinking. And <strong>five: a daily practice,</strong> small reps that turn self-trust into a habit instead of a one-time pep talk.&rdquo;</p>
+        <p>&ldquo;Notice the through-line. Every tool points back to evidence. That is the whole philosophy of the month in one word.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 4 ==================== -->
+    <h1>Slide 4: Confidence Is Not a Feeling You Wait For</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Central Shift</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the core idea the whole month rests on, and it is a reversal of how most of us operate. We treat confidence like weather. We wait to feel ready, and then we will act. The problem is that the feeling rarely arrives on its own, so we wait, and we wait.&rdquo;</p>
+        <p>&ldquo;Self-trust works the other way around. You do not wait for the feeling and then gather proof. You gather the proof, and the feeling follows. Confidence is not something you feel your way into; it is a case you build.&rdquo;</p>
+        <p>&ldquo;So we are going to stop chasing the feeling and start building the case: proof that you have handled hard things before, written down somewhere doubt cannot argue with it. That written record is the heart of this module.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 5 ==================== -->
+    <h1>Slide 5: Two Moves, Reframe the Narrative and Build the Evidence</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Framework</h3>
+    <div class="script-box">
+        <p>&ldquo;Look at the equation on the screen, because it is the map for the month. Self-trust is two moves working together.&rdquo;</p>
+        <p>&ldquo;<strong>Reframe the narrative.</strong> That is catching the distorted story, checking it, and rewriting it true. <strong>Build the evidence.</strong> That is gathering your proof, keeping it in a file, and practicing with it. One is about the thoughts; the other is about the facts.&rdquo;</p>
+        <p>&ldquo;And they need each other. Reframing without evidence is just arguing with yourself, and you will lose, because the doubt is a good debater. Evidence without reframing sits in a file you never open. Put them together and you get trust in yourself that holds up under pressure.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 6 ==================== -->
+    <h1>Slide 6: Imposter Feelings Are a Gap, Not a Flaw</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Naming It Precisely</h3>
+    <div class="script-box">
+        <p>&ldquo;Let's name the thing clearly, because naming it takes away some of its power. Imposter feelings are the gap between your real competence and how you see yourself. Your skill is genuinely high. Your self-perception just has not caught up. That gap is the entire problem, and a gap is something you can close.&rdquo;</p>
+        <p>&ldquo;Two things I want you to hear. It is not a diagnosis, and it is not a character defect. And it shows up most in capable people doing new, visible, stretching work. In other words, it tends to find you right where you are growing, which is exactly what we said a minute ago.&rdquo;</p>
+        <p>&ldquo;So we are not going to try to feel our way out of it. We are going to close the gap with evidence.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 7 ==================== -->
+    <h1>Slide 7: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat to Let It Land</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me read the line on the screen, and then give you a moment.&rdquo;</p>
+        <p>&ldquo;Doubt is loud. Evidence is quiet. This month you make the evidence something you can actually hear.&rdquo;</p>
+        <p>&ldquo;Pause the video if you want to. Notice how loud the doubt can get, and how rarely you give the evidence the same volume. That imbalance is what we are about to fix.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 8 ==================== -->
+    <h1>Slide 8: Know the Three Stories Doubt Tells</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Naming the Distortions</h3>
+    <div class="script-box">
+        <p>&ldquo;Self-doubt is not original. It tells the same few stories to almost everyone, and once you can name yours, you can answer it. Look at the three cards.&rdquo;</p>
+        <p>&ldquo;<strong>I got lucky.</strong> This one credits timing, help, or chance for what your skill and effort actually earned. <strong>They'll find out.</strong> This is the waiting-to-be-exposed story, the sense that any day now people will discover you are a fraud, no matter how much you have delivered. <strong>I'm not ready.</strong> This one keeps you on the sidelines until you feel certain, and that certainty never quite arrives.&rdquo;</p>
+        <p>&ldquo;Hear me on this: these are distortions, not facts. And you cannot answer a thought you have not caught. So the first move, always, is to name the exact story you are telling. That is what the first worksheet helps you do.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Invite them to silently pick which of the three is loudest for them. Most people recognize themselves instantly in one. That recognition is the point.</div>
+
+    <!-- ==================== SLIDE 9 ==================== -->
+    <h1>Slide 9: Activity, See Your Own Patterns</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 1: Imposter Syndrome Self-Assessment</h3>
+    <div class="script-box">
+        <p>&ldquo;Time to make this personal. Open the Imposter Syndrome Self-Assessment. Pause the video and actually do it; do not just watch me.&rdquo;</p>
+        <p>&ldquo;You will rate where self-doubt shows up for you, and the total will give you a sense of how loud these patterns are right now. The number is not a grade, it is information. Then you will name your triggers and the one story you tell most. That naming is the real work on this worksheet.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> Which of the three stories scored highest for you? Name it out loud, even just to yourself. Naming it is how you start to answer it.</div>
+
+    <!-- ==================== SLIDE 10 ==================== -->
+    <h1>Slide 10: Why "I Am Confident" Doesn't Work</h1>
+    <div class="time-badge">4&ndash;5 minutes</div>
+    <h3>Teaching Why Affirmations Alone Fail</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me take on the most common confidence advice, because I do not want you wasting time on something that does not work. Standing in the mirror repeating I am confident, I am confident. For most people, it bounces right off. And there is a reason.&rdquo;</p>
+        <p>&ldquo;Part of your brain is a fact-checker. When you assert I am confident with nothing behind it, that part quietly files it as not true and moves on. You cannot talk yourself into believing something you have no proof for. The affirmation has no receipts.&rdquo;</p>
+        <p>&ldquo;So the missing ingredient is evidence. An affirmation your brain can believe is one it can check. Not I am confident, but I have handled hard things before, and here they are. Same intention, completely different result, because the second one is backed by proof. That is what we build next.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 11 ==================== -->
+    <h1>Slide 11: Build a Case File for Yourself</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Introducing the Evidence File</h3>
+    <div class="script-box">
+        <p>&ldquo;This is the centerpiece tool of the month: the Evidence File. It is a running record of proof about you, and it has three kinds of entries. Look at the cards.&rdquo;</p>
+        <p>&ldquo;<strong>Wins:</strong> what you delivered. Projects shipped, problems solved, results you drove. <strong>Proof from others:</strong> what they said. Praise, thank-yous, and feedback, saved in their own words so you cannot explain it away later. <strong>Hard things:</strong> what you survived. The moments you were certain you could not, and did anyway.&rdquo;</p>
+        <p>&ldquo;Here is why it changes things. When doubt says you can't, you normally argue with it in your head, and you lose. With an Evidence File, you stop arguing and start reading. The file answers for you, in facts. It is the difference between a feeling and a record.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 12 ==================== -->
+    <h1>Slide 12: Activity, Start Your Evidence File</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 2: Evidence File Template</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Evidence File Template. This is the one I most want you to finish. Start filling it with proof you already have: wins, feedback, hard things you handled, skills you built.&rdquo;</p>
+        <p>&ldquo;One rule: do not wait for big, shiny wins. A problem you quietly solved, a kind note you got, a brutal week you got through, those all count, and they are often the most convincing. Aim for at least ten entries to start. The file is never finished; you will keep adding to it for years.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> What is one hard thing you were sure you couldn't do, and did? Put it in your file first. That is your anchor entry.</div>
+
+    <!-- ==================== SLIDE 13 ==================== -->
+    <h1>Slide 13: Reframing Is Accuracy, Not Positivity</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Defining Reframing Honestly</h3>
+    <div class="script-box">
+        <p>&ldquo;Now the second move: reframing. And I want to clear up what it is not, because a lot of people hear reframing and think toxic positivity, telling yourself everything is wonderful when it is not. That is not this.&rdquo;</p>
+        <p>&ldquo;Reframing is catching a thought that is distorted and correcting it to what is actually true, using evidence. It is honest, not sugar-coated. Often the accurate version is less harsh than the distortion, but the goal is accuracy, not cheerfulness.&rdquo;</p>
+        <p>&ldquo;Here is the difference. I always mess up presentations is a distortion; always is almost never true. My last presentation ran long, and three before it landed well is accurate. And notice, the accurate version is also the more useful one, because it tells you what to actually work on.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 14 ==================== -->
+    <h1>Slide 14: The Reframe in Three Steps</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Catch, Check, Reframe Tool</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the tool, three steps, on the screen. It is simple on purpose, because you need to be able to run it in real time.&rdquo;</p>
+        <p>&ldquo;<strong>Catch it.</strong> Notice the thought and write it down word for word. Vague dread is hard to fight; a specific sentence you can work with. <strong>Check it.</strong> Ask what the evidence actually says, on both sides, for and against. Your Evidence File does a lot of the work here. <strong>Reframe it.</strong> Rewrite the thought so it is both true and fair.&rdquo;</p>
+        <p>&ldquo;Catch, check, reframe. The first few times it is slow and deliberate, on paper. With reps it gets fast, until you can run it quietly in the middle of a meeting without anyone knowing you did.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 15 ==================== -->
+    <h1>Slide 15: Activity, Reframe Three Recurring Thoughts</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 3: Reframing Worksheet</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Reframing Worksheet. Pick three thoughts that keep circling, the ones on repeat, and run each one through catch, check, and reframe.&rdquo;</p>
+        <p>&ldquo;The most important column is the last one, the reframe. It has to be something you can actually believe. If your reframe feels like a lie, it is too far; pull it back toward the evidence until it feels true. True and fair beats positive and hollow every time.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 16 ==================== -->
+    <h1>Slide 16: Affirmations With Receipts</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching Evidence-Based Affirmations</h3>
+    <div class="script-box">
+        <p>&ldquo;Now we come back to affirmations, and we fix them. Remember, I am confident bounces off because there are no receipts. So we attach the receipts.&rdquo;</p>
+        <p>&ldquo;Look at the equation. A claim, plus the evidence, equals an affirmation you can believe. Not I handle hard things, full stop, but I handle hard things, like when I, and then a real example straight from your Evidence File. The evidence is what makes your brain stop and go, that is actually true.&rdquo;</p>
+        <p>&ldquo;This is why we built the file first. Your affirmations are not invented; they are assembled from proof you already gathered. That is the whole trick, and it is why these ones stick.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 17 ==================== -->
+    <h1>Slide 17: Activity, Build Affirmations You Can Believe</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 4: Evidence-Based Affirmations Builder</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Evidence-Based Affirmations Builder. Take proof points from your file and turn them into a short set of affirmations, each one with its receipt attached.&rdquo;</p>
+        <p>&ldquo;Then pick your top three, the ones that land hardest, and decide where you will actually see them: your lock screen, a sticky note on your monitor, a daily reminder. An affirmation you never read does nothing. Put them where your eyes already go.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 18 ==================== -->
+    <h1>Slide 18: Confidence Is a Practice, Not a Fix</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Daily Habit</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the part that makes it last. You do not build self-trust in one sitting and keep it forever. You build it the way you build any strength: small reps, most days, so the evidence stays fresh and the doubt stays answered.&rdquo;</p>
+        <p>&ldquo;Three simple reps, on the cards. <strong>Log one win,</strong> add a single proof point to your file at the end of the day. <strong>Read your file,</strong> and do it before the room that scares you, not after. <strong>Reframe one thought,</strong> catch one distortion a day and rewrite it true.&rdquo;</p>
+        <p>&ldquo;None of these takes more than a couple of minutes. That is the point. A practice you will actually keep beats a perfect routine you abandon by Thursday.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 19 ==================== -->
+    <h1>Slide 19: Activity, Design a Practice You'll Keep</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 5: Daily Confidence Practice Guide</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Daily Confidence Practice Guide. Choose just two or three reps, not all of them, and attach them to something you already do, so they happen without willpower.&rdquo;</p>
+        <p>&ldquo;Then plan for the big moments in advance: decide what you will do in the ten minutes before the high-stakes room. And make a two-week commitment with a way to track it. Short and kept beats ambitious and dropped.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> What existing habit will you attach your reps to? Name it. The anchor is what makes a new practice survive past week one.</div>
+
+    <!-- ==================== SLIDE 20 ==================== -->
+    <h1>Slide 20: Self-Doubt Hits Differently When You're "the Only"</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Naming the Realities and the Moves</h3>
+    <div class="script-box">
+        <p>&ldquo;I want to speak directly to why this is harder for us, and then to what we do about it. Two columns on the screen: the realities, and the moves.&rdquo;</p>
+        <p>&ldquo;The <strong>realities.</strong> When you are the only one like you, every stumble feels magnified and watched, so doubt has more to feed on. Feedback can be inconsistent or biased, which makes it a shaky mirror for your actual worth. And the pressure to be twice as good keeps the bar impossible and the doubt well fed.&rdquo;</p>
+        <p>&ldquo;Now the <strong>moves.</strong> Keep your own record, so your sense of your work does not depend on a biased room. Weigh evidence over offhand comments; one bad note is a single data point, not a verdict on you. And let the file hold the truth on the days the world under-credits you. For us, the Evidence File is not just a confidence tool. It is a counterweight.&rdquo;</p>
+    </div>
+    <div class="woc-note"><strong>WOC Context:</strong> Structural, not self-blame. The doubt is amplified by real conditions, being the only, biased feedback, the twice-as-good bar. The Evidence File is framed as a durable counterweight the participant controls. No statistics on this slide.</div>
+
+    <!-- ==================== SLIDE 21 ==================== -->
+    <h1>Slide 21: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat Before the Close</h3>
+    <div class="script-box">
+        <p>&ldquo;Before we pull it together, the words on the screen.&rdquo;</p>
+        <p>&ldquo;You do not have to feel ready to be ready. The evidence was there before the feeling caught up.&rdquo;</p>
+        <p>&ldquo;Pause here if you want to. If you have been waiting to feel ready before you step forward, let this be the month you stop waiting. The proof is already behind you. The feeling will catch up once you start reading it.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 22 ==================== -->
+    <h1>Slide 22: Key Takeaways</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>What to Remember</h3>
+    <div class="script-box">
+        <p>&ldquo;Six things to carry with you. <strong>One: confidence is built, not felt.</strong> Gather the evidence, and the feeling follows. <strong>Two: doubt gets loud right after you grow,</strong> so read it as stretching, not failing. <strong>Three: name the story to answer it,</strong> whether it is I got lucky, they'll find out, or I'm not ready.&rdquo;</p>
+        <p>&ldquo;<strong>Four: evidence beats affirmations,</strong> so anchor every claim to proof you can check. <strong>Five: reframe for accuracy, not positivity,</strong> catch it, check it, rewrite it true. And <strong>six: make it a daily rep,</strong> because self-trust is a practice you keep, not a fix you apply once.&rdquo;</p>
+        <p>&ldquo;Every one of those maps to a worksheet you now have. The case for you is right there, waiting to be built.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 23 ==================== -->
+    <h1>Slide 23: Homework &amp; Close, Build the Case for Yourself</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>Assigning the Work and Closing</h3>
+    <div class="script-box">
+        <p>&ldquo;Your homework, five parts. Complete all five worksheets: the Imposter Syndrome Self-Assessment, the Evidence File Template, the Reframing Worksheet, the Affirmations Builder, and the Daily Confidence Practice Guide. Start your Evidence File with at least ten proof points. Reframe your loudest recurring thought, the one that runs most often, and write the true version. Begin the daily practice, one small rep a day for the next two weeks. And read your file before one big moment, on purpose, when it counts.&rdquo;</p>
+        <p>&ldquo;And here is where we are headed. Self-trust is the foundation. Next month, in December, we protect it: boundaries, cleaner decisions, and a personal operating system, so the confidence you built this month does not get spent on everyone else's priorities. This month you built the case for yourself. Next month you protect your time to live it. I will see you there.&rdquo;</p>
+    </div>
+
+    <div class="key-points">
+        <strong>Module at a glance:</strong>
+        <ul>
+            <li>Lane: Sustainability</li>
+            <li>Anchor tools: Imposter Syndrome Self-Assessment &middot; Evidence File Template &middot; Reframing Worksheet &middot; Evidence-Based Affirmations Builder &middot; Daily Confidence Practice Guide</li>
+            <li>Participant deliverable: a started Evidence File of proof points, a set of evidence-based affirmations, and a daily confidence practice they will keep</li>
+            <li>No statistics are used in this module; every slide is framework and teaching.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Module 11: Evidence-Based Confidence, From Self-Doubt to Self-Trust &middot; Executive Leadership Lab</p>
+        <p>Coaching Women of Color&reg; | coachingwomenofcolor.com | wendy@coachingwomenofcolor.com</p>
+        <p>Confidential, For Facilitator Use Only</p>
+    </div>
+</body>
+</html>
