@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 12: Reclaim Your Time - Facilitator Talking Points</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7; color: #333; background: #fff;
+            padding: 40px; max-width: 900px; margin: 0 auto;
+        }
+
+        @media print {
+            body { padding: 20px; font-size: 11pt; }
+            .no-print { display: none; }
+            .page-break { page-break-before: always; }
+            h1 { font-size: 24pt; } h2 { font-size: 16pt; } h3 { font-size: 13pt; }
+        }
+        @media screen and (max-width: 768px) {
+            body { padding: 20px; }
+            .download-bar { padding: 12px 20px; flex-direction: column; gap: 10px; }
+            .download-bar h1 { font-size: 14px; text-align: center; }
+            .spacer { height: 100px; }
+            .header h1 { font-size: 26px; } .header p { font-size: 16px; }
+            h1 { font-size: 22px; margin: 32px 0 16px; } h2 { font-size: 18px; }
+            .script-box { padding: 16px 20px; } .script-box p { font-size: 15px; }
+            .key-points { padding: 16px; } .engagement-box { padding: 14px 16px; } .checklist { padding: 16px; }
+        }
+        @media screen and (max-width: 480px) {
+            body { padding: 12px; }
+            .download-bar { padding: 10px 12px; } .download-bar h1 { font-size: 12px; }
+            .download-btn { padding: 8px 16px; font-size: 12px; }
+            .spacer { height: 90px; }
+            .header { margin-bottom: 32px; padding-bottom: 24px; } .header h1 { font-size: 22px; } .logo { height: 50px; }
+            h1 { font-size: 20px; margin: 24px 0 12px; padding-top: 16px; } h2 { font-size: 16px; } h3 { font-size: 13px; }
+            .script-box { padding: 12px 14px; } .script-box p { font-size: 14px; line-height: 1.6; }
+            .time-badge { font-size: 11px; padding: 3px 10px; }
+        }
+
+        .download-bar { position: fixed; top: 0; left: 0; right: 0; background: #1A1A1A; color: #fff; padding: 16px 40px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; }
+        .download-bar h1 { font-size: 18px; font-weight: 600; }
+        .download-btn { background: #2A7B8C; color: #fff; border: none; padding: 10px 24px; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer; font-family: inherit; }
+        .download-btn:hover { background: #236573; }
+        .spacer { height: 80px; }
+
+        .header { text-align: center; margin-bottom: 48px; padding-bottom: 32px; border-bottom: 3px solid #1A1A1A; }
+        .logo { height: 60px; margin-bottom: 24px; }
+        .header h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 32px; color: #1A1A1A; margin-bottom: 8px; }
+        .header p { font-size: 18px; color: #666; }
+
+        h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; color: #1A1A1A; margin: 40px 0 8px; }
+        h3 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: #2A7B8C; margin: 20px 0 8px; }
+
+        .time-badge { display: inline-block; background: #2A7B8C; color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+
+        .script-box { background: #FAF8F5; border-left: 4px solid #D4A574; padding: 24px 28px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+        .script-box p { margin-bottom: 16px; line-height: 1.8; }
+        .script-box p:last-child { margin-bottom: 0; }
+
+        .key-points { background: #f5f5f5; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .key-points ul { margin-left: 20px; }
+        .key-points li { margin-bottom: 8px; }
+
+        .example-box { background: #EEF6F1; border: 1px solid #4A9B7F; padding: 16px 20px; margin: 16px 0; border-radius: 6px; font-size: 15px; }
+        .example-box strong { color: #2E7D57; }
+        .example-box .ex-label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #2E7D57; margin-bottom: 8px; }
+
+        .engagement-box { background: #E8F4F6; border: 1px solid #2A7B8C; padding: 16px 20px; margin: 16px 0; border-radius: 6px; }
+        .engagement-box strong { color: #2A7B8C; }
+
+        .woc-note { background: #F3E5F5; border-left: 4px solid #9C27B0; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .woc-note strong { color: #7B1FA2; }
+
+        .delivery-note { background: #FFF9F0; border-left: 4px solid #D4A574; padding: 16px 20px; margin: 16px 0; font-size: 14px; border-radius: 0 6px 6px 0; }
+        .delivery-note strong { color: #B8893F; }
+
+        .checklist { background: #FFF9F5; border: 1px solid #D4A574; padding: 20px 24px; margin: 16px 0; border-radius: 8px; }
+        .checklist ul { list-style: none; margin: 0; }
+        .checklist li { padding: 8px 0; padding-left: 28px; position: relative; border-bottom: 1px solid #F0EBE5; }
+        .checklist li:last-child { border-bottom: none; }
+        .checklist li::before { content: '\2610'; position: absolute; left: 0; color: #D4A574; font-size: 18px; }
+
+        .footer { margin-top: 60px; padding-top: 32px; border-top: 2px solid #E5E0D8; text-align: center; font-size: 13px; color: #999; }
+        .footer p { margin-bottom: 4px; }
+    </style>
+</head>
+<body>
+    <div class="download-bar no-print">
+        <h1>Module 12 Talking Points - Detailed Script</h1>
+        <button class="download-btn" onclick="window.print()">Download / Print PDF</button>
+    </div>
+
+    <div class="spacer no-print"></div>
+
+    <div class="header">
+        <img src="https://coachingwomenofcolor.com/logo.webp" alt="CWC" class="logo">
+        <h1>Module 12: Reclaim Your Time</h1>
+        <p>Boundaries, Decisions &amp; Your Personal Operating System</p>
+        <p style="font-size: 14px; margin-top: 12px; color: #999;">Detailed Script for Recorded Module &middot; 24-Slide Deck &middot; Lane: Sustainability &middot; Program Finale</p>
+    </div>
+
+    <h1>Pre-Recording Checklist</h1>
+    <div class="checklist">
+        <ul>
+            <li>Screen share tested with the slide deck open and full-screen</li>
+            <li>All six worksheets uploaded to the platform:
+                <ul style="margin-top: 8px; margin-left: 20px; list-style: disc;">
+                    <li>Boundaries Workbook</li>
+                    <li>Yes/No Decision Framework</li>
+                    <li>Boundary Scripts Library</li>
+                    <li>Calendar Audit Template</li>
+                    <li>90-Day Sustainability Plan</li>
+                    <li>Board of Advisors Maintenance Tracker</li>
+                </ul>
+            </li>
+            <li>One of your own examples ready: a boundary you set that changed your week, or a "yes" you regret</li>
+            <li>A warm year-end tone prepared; this is the final module of the program</li>
+            <li>Quiet recording environment with good lighting</li>
+            <li>Water, notes, and a timer for the six activity sections</li>
+        </ul>
+    </div>
+
+    <!-- ==================== SLIDE 1 ==================== -->
+    <h1>Slide 1: Reclaim Your Time, Boundaries, Decisions &amp; Your Personal Operating System</h1>
+    <div class="time-badge">2&ndash;3 minutes</div>
+    <h3>Opening Script</h3>
+    <div class="script-box">
+        <p>&ldquo;Welcome to Module 12, the final month of the Executive Leadership Lab. Give yourself a moment to take that in. You have spent a year building how you lead. This month we make sure you can keep it, by protecting the one resource everything else runs on: your time.&rdquo;</p>
+        <p>&ldquo;And here is the premise, right on the screen. You do not reclaim your time by working harder or moving faster. You reclaim it by deciding on purpose, and by building systems that hold when you are tired. That is what we build this month: a personal operating system.&rdquo;</p>
+        <p>&ldquo;Let's bring the year home.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> This is the finale. Open with a little warmth and acknowledgment of the full year. Keep the energy grounded and practical, this month is about systems, not inspiration.</div>
+
+    <!-- ==================== SLIDE 2 ==================== -->
+    <h1>Slide 2: You Can't Out-Hustle a Full Calendar</h1>
+    <div class="time-badge">4&ndash;5 minutes</div>
+    <h3>Framing Why This Matters, and the Key Distinction</h3>
+    <div class="script-box">
+        <p>&ldquo;Let's name where so much good leadership quietly breaks down. Not skill, not ambition. Time. Specifically, a calendar so full that there is no room left to lead, only to react.&rdquo;</p>
+        <p>&ldquo;I want to draw one clear line, because it matters. Over the summer, our integration work was about energy: rest, recovery, protecting your capacity. This month is different. This month is about decisions. Summer was energy; December is decisions. What you say yes to, what you let go, and the systems that choose for you on the days your willpower is gone.&rdquo;</p>
+        <p>&ldquo;Because here is the truth: you cannot out-hustle a full calendar. More effort poured into an overcommitted week just burns you faster. The way out is better decisions, built into a system.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> Land the Summer-equals-energy, December-equals-decisions distinction clearly; it is the hinge of the whole module. Participants who did summer integration will recognize the contrast.</div>
+
+    <!-- ==================== SLIDE 3 ==================== -->
+    <h1>Slide 3: What You'll Gain</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>Walking the Six Outcomes</h3>
+    <div class="script-box">
+        <p>&ldquo;Six things this month, each tied to a worksheet you will actually fill in.&rdquo;</p>
+        <p>&ldquo;<strong>One: clear boundaries,</strong> so you know what you will and will not take on before you are even asked. <strong>Two: a yes/no filter,</strong> so you stop deciding by guilt or reflex. <strong>Three: scripts to say no,</strong> the actual words that hold the line and the relationship at the same time.&rdquo;</p>
+        <p>&ldquo;<strong>Four: a calendar that matches your priorities,</strong> once you see the gap between the two. <strong>Five: a 90-day plan</strong> short enough that you will actually keep it. And <strong>six: a way to keep your board warm,</strong> a light cadence so the relationships you built this year do not go cold.&rdquo;</p>
+        <p>&ldquo;Put those six together and you have a personal operating system. That is the deliverable for the month.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 4 ==================== -->
+    <h1>Slide 4: You Don't Have a Time Problem. You Have a Decisions Problem.</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Central Shift</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the core idea, and it reframes the whole thing. Most of us think we have a time problem, not enough hours. But there will never be more hours. Everyone gets the same twenty-four. So the problem is not the amount of time, it is the decisions about where it goes.&rdquo;</p>
+        <p>&ldquo;Sit with the line on the screen: every yes is a no to something else. When you say yes to the extra project, you are saying no to something, your focus, your evening, another priority, whether or not you ever say that no out loud. The no happens either way. The only question is whether you chose it.&rdquo;</p>
+        <p>&ldquo;So we stop trying to cram everything in, and we start deciding on purpose: what gets your time, what does not, and what rules make those choices automatic so you are not relitigating them every day.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 5 ==================== -->
+    <h1>Slide 5: Your Personal Operating System</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Framework</h3>
+    <div class="script-box">
+        <p>&ldquo;Look at the equation on the screen, because it is the map for the month. A personal operating system has three parts.&rdquo;</p>
+        <p>&ldquo;<strong>Boundaries:</strong> what you will and will not take on. <strong>Decisions:</strong> a filter you run every ask through, so you are not deciding from scratch. <strong>Systems:</strong> the rhythms and defaults that run on autopilot. Add those three together and you get reclaimed time.&rdquo;</p>
+        <p>&ldquo;And here is why this matters more than a burst of motivation. Willpower runs out by Thursday afternoon. A system does not. We are building all three this month so your time is protected by design, not by discipline. When you are exhausted is exactly when the system earns its keep.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 6 ==================== -->
+    <h1>Slide 6: A Boundary Is a Decision, Made in Advance</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Defining Boundaries</h3>
+    <div class="script-box">
+        <p>&ldquo;Let's start with boundaries, and clear up what they are. A boundary is not a wall that keeps people out, and it is not about being difficult. A boundary is a decision about what you will and will not take on, made in advance, before the moment, so you are not negotiating it under pressure with someone looking at you expectantly.&rdquo;</p>
+        <p>&ldquo;And here is the honest diagnosis for most of us. We do not have a boundary problem in theory. We know what we want. We have a leak: that specific moment where, caught off guard, we say yes to the very thing we had already decided was a no.&rdquo;</p>
+        <p>&ldquo;So the work is not inventing boundaries from scratch. It is finding your leaks and sealing them with a decision you make now, while it is calm.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 7 ==================== -->
+    <h1>Slide 7: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat to Let It Land</h3>
+    <div class="script-box">
+        <p>&ldquo;Let me read the line on the screen, and then give you a moment.&rdquo;</p>
+        <p>&ldquo;Every yes is a no to something else. This month you decide which, on purpose.&rdquo;</p>
+        <p>&ldquo;Pause the video if you want to. Think of one yes you gave recently that was really a no to something you cared about more. Hold that one in mind. The next worksheet is where we find the pattern underneath it.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 8 ==================== -->
+    <h1>Slide 8: Activity, Find Where Your Boundaries Leak</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 1: Boundaries Workbook</h3>
+    <div class="script-box">
+        <p>&ldquo;Time to make this real. Open the Boundaries Workbook. Pause the video and actually do it.&rdquo;</p>
+        <p>&ldquo;Go domain by domain, work hours, meetings, email, requests, and name where your time actually leaks, what that leak costs you, and the specific boundary you will set instead. Make each boundary something you could say in a single sentence. If you cannot say it simply, you will not hold it.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> Which single leak costs you the most time or peace? That is the boundary to set first. Name it out loud.</div>
+
+    <!-- ==================== SLIDE 9 ==================== -->
+    <h1>Slide 9: Stop Deciding by Guilt or Reflex</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Decision Problem</h3>
+    <div class="script-box">
+        <p>&ldquo;Now, decisions. Here is how most of us answer requests: on autopilot. Someone asks, and we say yes because we feel bad saying no, or because we have always said yes, or because it is easier in the moment. That is deciding by guilt or by reflex.&rdquo;</p>
+        <p>&ldquo;And that is exactly how a calendar quietly fills up with everyone else's priorities instead of your own. Not through one big bad decision, but through a hundred small automatic yeses.&rdquo;</p>
+        <p>&ldquo;A decision filter replaces the reflex with a pause. Before you answer, you run the ask through a few honest questions, and you let the answer decide, not the guilt. The next slide gives you the filter.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 10 ==================== -->
+    <h1>Slide 10: The Yes/No Filter</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Three-Question Tool</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the filter, three questions, on the screen. Run any ask through these before you answer.&rdquo;</p>
+        <p>&ldquo;<strong>Does it fit?</strong> Does this move one of my real priorities, or just someone else's? <strong>Is it mine?</strong> Am I the only one who can do this, or am I just the easiest person to ask? That second one catches a lot. <strong>Worth the trade?</strong> What drops off my plate if I say yes, and am I actually willing to lose it?&rdquo;</p>
+        <p>&ldquo;If you get two or three no's, or even a lukewarm yes, that is a decline or a renegotiation. And remember, you do not have to answer on the spot. 'Let me check and come back to you' is a complete, professional answer that buys you the time to run the filter.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 11 ==================== -->
+    <h1>Slide 11: Activity, Run Real Requests Through the Filter</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 2: Yes/No Decision Framework</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Yes/No Decision Framework. Do not use hypotheticals; use the real asks sitting on your plate right now.&rdquo;</p>
+        <p>&ldquo;Run each one through the three questions and make the call: yes, no, renegotiate, or delegate. Then pick one commitment you have been carrying that clearly does not pass the filter, and plan how you will hand it back. That one is often the most freeing part of the whole month.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 12 ==================== -->
+    <h1>Slide 12: You Can Hold the Line and the Relationship</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Teaching How to Say No</h3>
+    <div class="script-box">
+        <p>&ldquo;Here is the thing that actually stops us. Most of us do not fear the boundary itself. We fear the conversation. We say yes to avoid one awkward moment, and then pay for it for weeks. So let's make the conversation easier.&rdquo;</p>
+        <p>&ldquo;Three moves, on the cards. <strong>Warmth, then clarity:</strong> acknowledge the person, then give a clear answer. Kind and clear, not mushy and vague. <strong>No is a sentence:</strong> you can decline without a paragraph of justification. Over-explaining actually invites debate, because every reason you give is something to argue with. <strong>Offer the alternative:</strong> when you can, point to another time, another path, or another person. A no can still be helpful.&rdquo;</p>
+        <p>&ldquo;You can hold the boundary and the relationship. The script is what makes that possible in the moment, and that is the next worksheet.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 13 ==================== -->
+    <h1>Slide 13: Activity, Write the Lines You'll Actually Use</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 3: Boundary Scripts Library</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Boundary Scripts Library. There are starter scripts at the top; borrow them and make them sound like you, then write your own for the situations you face most.&rdquo;</p>
+        <p>&ldquo;The whole point is to decide the words now, while it is calm, so the no is ready before you are put on the spot. And pick one to say out loud until it feels natural. Saying it once in private makes it far easier to say for real.&rdquo;</p>
+    </div>
+    <div class="engagement-box"><strong>Activity prompt:</strong> What is the one situation where you always cave? Write that script first, and rehearse it twice out loud.</div>
+
+    <!-- ==================== SLIDE 14 ==================== -->
+    <h1>Slide 14: Your Calendar Is a Mirror</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Calendar Audit</h3>
+    <div class="script-box">
+        <p>&ldquo;Now we move from decisions to the record of your decisions: your calendar. Here is the uncomfortable truth. Your calendar does not show what you say matters. It shows what actually gets your hours. It is a mirror, and sometimes the reflection is a surprise.&rdquo;</p>
+        <p>&ldquo;For most of us there is a gap between what we claim to value and where the time really goes. We say family, or strategy, or health, and the calendar says back-to-back meetings. That gap is not a character flaw; it is just information. And it is the whole problem to solve.&rdquo;</p>
+        <p>&ldquo;You cannot fix what you have not seen. So we audit one real week, honestly, and then decide what to keep, what to cut, and what to hand off.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 15 ==================== -->
+    <h1>Slide 15: Activity, Audit a Real Week</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 4: Calendar Audit Template</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Calendar Audit Template. Look back at one real week, not an ideal one, and list where your hours actually went. Group similar things together and estimate the time.&rdquo;</p>
+        <p>&ldquo;Then be honest: rate how well each block matched your real priorities, and mark it keep, cut, or delegate. Watch for the low-priority blocks that quietly eat the week. At the end, commit to one thing you will cut and one you will hand off. One real change this week beats a long wishlist you never start.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 16 ==================== -->
+    <h1>Slide 16: Decide Once, Not Every Day</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the Personal Operating System</h3>
+    <div class="script-box">
+        <p>&ldquo;Let's pull the pieces into a system. A personal operating system is the small set of rules, rhythms, and defaults that run your week, so you are not re-deciding the same things over and over with willpower you do not have.&rdquo;</p>
+        <p>&ldquo;Three parts, on the cards. <strong>Rules</strong> are standing decisions: no meetings before 10, email twice a day, Fridays for deep work. <strong>Rhythms</strong> are repeating blocks: a weekly planning hour, a monthly review, protected focus time. <strong>Defaults</strong> are your automatic answers: what you say yes or no to without having to think it through again.&rdquo;</p>
+        <p>&ldquo;The magic word here is 'once.' You decide once that Friday mornings are for deep work, and then you never spend willpower defending that slot again. The system holds it for you.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 17 ==================== -->
+    <h1>Slide 17: Plan in Seasons, Not Resolutions</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching the 90-Day Horizon</h3>
+    <div class="script-box">
+        <p>&ldquo;Since we are closing the year, let's talk about planning the next stretch, and why most of it fails. A full year is too long to plan; the world changes and the plan goes stale. A single week is too short to protect anything meaningful. Ninety days is the sweet spot. Long enough to matter, short enough that you can actually see the finish line and keep it.&rdquo;</p>
+        <p>&ldquo;And notice why New Year's resolutions fade by February. They are vague, and they are alone, with no system around them. A 90-day plan is different: it names a few real priorities, the boundaries that protect them, and, crucially, what you will stop doing to make room. You cannot add without subtracting.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 18 ==================== -->
+    <h1>Slide 18: Activity, Build Your 90-Day Plan</h1>
+    <div class="time-badge">12&ndash;15 minutes</div>
+    <h3>Worksheet 5: 90-Day Sustainability Plan</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the 90-Day Sustainability Plan. Keep it tight; a plan you can hold in your head is a plan you will follow.&rdquo;</p>
+        <p>&ldquo;Name three priorities at most, the boundaries that protect them, what you will stop doing to make room, and the weekly rhythms that carry it. Then set one honest measure of success and a real check-in date on your calendar. That date is what turns a nice document into a living plan.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 19 ==================== -->
+    <h1>Slide 19: Don't Let the Board Go Cold</h1>
+    <div class="time-badge">4 minutes</div>
+    <h3>Teaching Relationship Maintenance</h3>
+    <div class="script-box">
+        <p>&ldquo;One more system, and it is about people. Back in June you built a board of advisors, the mentors, sponsors, and peers who back your growth. Here is the mistake almost everyone makes: they go quiet, and then they only reach out when they need something. By then the relationship is cold, and the ask feels transactional.&rdquo;</p>
+        <p>&ldquo;Relationships do not keep themselves. The fix is not more effort; it is a cadence. Light, regular touchpoints, a note, a quick check-in, a congratulations, so the connection stays warm. Then when you genuinely need support, it is already there, because you never let it lapse.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 20 ==================== -->
+    <h1>Slide 20: Activity, Set a Cadence for Your Board</h1>
+    <div class="time-badge">10&ndash;12 minutes</div>
+    <h3>Worksheet 6: Board of Advisors Maintenance Tracker</h3>
+    <div class="script-box">
+        <p>&ldquo;Open the Board of Advisors Maintenance Tracker. List the people on your board, and for each one note their role, when you last connected, when you will reach out next, and how often.&rdquo;</p>
+        <p>&ldquo;The goal is a rhythm you can keep, not a burst you cannot sustain. A quick check-in counts; it does not have to be a meeting. And pick one person you have gone quiet with to reach out to this week, with no ask attached. Start warm before you need anything.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 21 ==================== -->
+    <h1>Slide 21: Protecting Your Time as a Woman of Color</h1>
+    <div class="time-badge">5 minutes</div>
+    <h3>Naming the Realities and the Moves</h3>
+    <div class="script-box">
+        <p>&ldquo;I want to speak directly to why protecting your time is harder for us, and then to what we do about it. Two columns on the screen: the realities, and the moves.&rdquo;</p>
+        <p>&ldquo;The <strong>realities.</strong> We are over-asked for the unseen work: the extra committees, the mentoring, the office housework that someone has to do and somehow keeps landing on us. A 'no' from us can be judged more harshly, so we over-explain or just give in to stay safe. And the cultural tax on our time is real, it adds up, and it is rarely counted or rewarded.&rdquo;</p>
+        <p>&ldquo;Now the <strong>moves.</strong> Let the filter and the scripts carry the no, so it becomes a system you run, not a confrontation you dread. Decline cleanly, without the long apology that just invites a debate. And protect your time for the work that actually advances you, not only the work that helps everyone else look good. Your time is a leadership resource. Guarding it is not selfish; it is strategic.&rdquo;</p>
+    </div>
+    <div class="woc-note"><strong>WOC Context:</strong> Structural, not self-blame. The over-asking and the harsher judgment of "no" are real external conditions; the systems (filter, scripts, cadence) are what put control back in the participant's hands. Keep it affirming and practical. No statistics on this slide.</div>
+
+    <!-- ==================== SLIDE 22 ==================== -->
+    <h1>Slide 22: Reflection</h1>
+    <div class="time-badge">2 minutes</div>
+    <h3>A Beat Before the Close</h3>
+    <div class="script-box">
+        <p>&ldquo;Before we close the module, and the year, the words on the screen.&rdquo;</p>
+        <p>&ldquo;Protecting your time is not selfish. It is how you make your best work, and yourself, possible.&rdquo;</p>
+        <p>&ldquo;Pause here if you want to. So many of us were taught that being endlessly available is the same as being good. It is not. The leaders who last are the ones who protect the time to think, to rest, and to do the work only they can do. Let that be the permission you carry into the new year.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 23 ==================== -->
+    <h1>Slide 23: Key Takeaways</h1>
+    <div class="time-badge">3 minutes</div>
+    <h3>What to Remember</h3>
+    <div class="script-box">
+        <p>&ldquo;Six things to carry with you. <strong>One: it's a decisions problem,</strong> not a time problem; you reclaim time by choosing. <strong>Two: a boundary is a decision made in advance,</strong> so you are not negotiating under pressure. <strong>Three: run asks through a filter,</strong> does it fit, is it mine, is it worth the trade.&rdquo;</p>
+        <p>&ldquo;<strong>Four: hold the line and the relationship,</strong> warmth then clarity, and no is a complete sentence. <strong>Five: build a system, not more willpower,</strong> rules, rhythms, and defaults that run without you. And <strong>six: plan in 90-day seasons,</strong> short enough to keep, long enough to matter.&rdquo;</p>
+        <p>&ldquo;Every one of those maps to a worksheet you now have. Together, they are your personal operating system.&rdquo;</p>
+    </div>
+
+    <!-- ==================== SLIDE 24 ==================== -->
+    <h1>Slide 24: Homework, Close &amp; Year-End Wrap</h1>
+    <div class="time-badge">4&ndash;5 minutes</div>
+    <h3>Assigning the Work and Closing the Year</h3>
+    <div class="script-box">
+        <p>&ldquo;Your homework, four parts. Complete all six worksheets. Set three boundaries, with the scripts to back them, starting with the leaks that cost you most. Run one real calendar audit, and then actually cut or delegate one recurring thing. And finish your 90-day plan and set the cadence for your board.&rdquo;</p>
+        <p>&ldquo;And now let me close the year. Look at what you built. You started with <strong>Direction</strong>, where you are going. You built your <strong>Value</strong>, what you contribute, and your <strong>Influence</strong>, how you move decisions. You grew your <strong>Leadership</strong> of others, and this fall you turned to <strong>Sustainability</strong>, how you keep going, and <strong>Relationships</strong>, who supports your growth. You did not just learn to lead this year. You built the systems to keep leading.&rdquo;</p>
+        <p>&ldquo;So carry your personal operating system into the new year, on your own terms. Protect your time, make your decisions on purpose, and lead as the whole, resourced, evidence-backed leader you have become. It has been an honor to walk the year with you. Go build what is yours.&rdquo;</p>
+    </div>
+    <div class="delivery-note"><strong>Delivery note:</strong> This is the final slide of the entire program. Slow down. Let the year-in-review land, name the six lanes with warmth, and close on genuine appreciation. This is the note participants will remember the whole Lab by.</div>
+
+    <div class="key-points">
+        <strong>Module at a glance:</strong>
+        <ul>
+            <li>Lane: Sustainability &middot; Program finale (Module 12 of 12)</li>
+            <li>Anchor tools: Boundaries Workbook &middot; Yes/No Decision Framework &middot; Boundary Scripts Library &middot; Calendar Audit Template &middot; 90-Day Sustainability Plan &middot; Board of Advisors Maintenance Tracker</li>
+            <li>Participant deliverable: a personal operating system, boundaries with scripts, a decision filter, an audited calendar, a 90-day plan, and a board-maintenance cadence</li>
+            <li>Key distinction: Summer Integration = ENERGY; December = DECISIONS</li>
+            <li>No statistics are used in this module; every slide is framework and teaching.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Module 12: Reclaim Your Time, Boundaries, Decisions &amp; Your Personal Operating System &middot; Executive Leadership Lab</p>
+        <p>Coaching Women of Color&reg; | coachingwomenofcolor.com | wendy@coachingwomenofcolor.com</p>
+        <p>Confidential, For Facilitator Use Only</p>
+    </div>
+</body>
+</html>
