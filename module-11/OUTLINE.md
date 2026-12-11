@@ -1,4 +1,4 @@
-# Module 11 (NOVEMBER) — Evidence-Based Confidence: From Self-Doubt to Self-Trust
+# Module 9 (NOVEMBER) — Evidence-Based Confidence: From Self-Doubt to Self-Trust
 ## MASTER OUTLINE (single source of truth)
 > Built following the module playbook. `slides.html` and `talking-points.html` are generated FROM this file so they cannot drift.
 
@@ -23,13 +23,13 @@ Reframe internal narratives; build self-trust on evidence, not affirmations. Thi
 - Fonts: Source Serif 4 (headings), Inter (body). Tokens: primary #1A1A1A, accent #2A7B8C, accent-warm #D4A574, bg #FAF8F5, etc.
 - Logo: `https://coachingwomenofcolor.com/logo.webp` (brightness(0) invert(1) on dark slides).
 - Title slide: dark gradient + CWC photo backdrop `images/0B1A7947.jpg` at opacity 0.18 (same photo as module-9/10, for consistency).
-- 23 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 11 — November"**. Counter "N / 23".
-- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 11 — November" label.
+- 23 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 9 — November"**. Counter "N / 23".
+- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 9 — November" label.
 
 ---
 
 ## SLIDE-BY-SLIDE
-1. **TITLE (dark + cover photo)** — "Evidence-Based Confidence: From Self-Doubt to Self-Trust" · Module 11 — November · lead on building confidence on evidence, not hype · meta: Lane: Sustainability · Coaching Women of Color.
+1. **TITLE (dark + cover photo)** — "Evidence-Based Confidence: From Self-Doubt to Self-Trust" · Module 9 — November · lead on building confidence on evidence, not hype · meta: Lane: Sustainability · Coaching Women of Color.
 2. **WHY THIS MODULE** — Self-doubt shows up loudest right after you stretch into something bigger. Confidence built on hype crashes; confidence built on evidence holds. (ties back to October: leading as "the only")
 3. **WHAT YOU'LL GAIN** — 5 outcomes tied to the tools: a read on your self-doubt patterns, an Evidence File of proof, a reframing skill, evidence-based affirmations, and a daily confidence practice.
 4. **THE CORE IDEA** — Confidence is not a feeling you wait for, it is a case you build. Self-trust on evidence, not affirmations.

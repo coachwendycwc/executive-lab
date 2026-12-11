@@ -1,4 +1,4 @@
-# Module 10 (OCTOBER) — Inclusive Leadership: Lead Authentically & Build Your Coalition
+# Module 8 (OCTOBER) — Inclusive Leadership: Lead Authentically & Build Your Coalition
 ## MASTER OUTLINE (single source of truth)
 > Built following the module playbook. `slides.html` (and talking-points.html when generated) are generated FROM this file so they cannot drift.
 
@@ -23,13 +23,13 @@ Lead inclusive teams while maintaining your authentic leadership style. Addresse
 - Fonts: Source Serif 4 (headings), Inter (body). Tokens: primary #1A1A1A, accent #2A7B8C, accent-warm #D4A574, bg #FAF8F5, etc.
 - Logo: `https://coachingwomenofcolor.com/logo.webp` (brightness(0) invert(1) on dark slides).
 - Title slide: dark gradient + CWC photo backdrop `images/0B1A7947.jpg` at opacity 0.18 (same photo as module-9, for consistency).
-- 23 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 10 — October"**. Counter "N / 23".
-- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 10 — October" label.
+- 23 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 8 — October"**. Counter "N / 23".
+- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 8 — October" label.
 
 ---
 
 ## SLIDE-BY-SLIDE
-1. **TITLE (dark + cover photo)** — "Inclusive Leadership: Lead Authentically & Build Your Coalition" · Module 10 — October · lead on leading as yourself and building collective power · meta: Lane: Leadership + Culture · Coaching Women of Color.
+1. **TITLE (dark + cover photo)** — "Inclusive Leadership: Lead Authentically & Build Your Coalition" · Module 8 — October · lead on leading as yourself and building collective power · meta: Lane: Leadership + Culture · Coaching Women of Color.
 2. **WHY THIS MODULE** — Leading as "the only" is its own weight, and going it alone has a ceiling. This month: lead authentically and build a coalition.
 3. **WHAT YOU'LL GAIN** — 5 outcomes tied to the tools: a leadership identity statement, a read on your inclusive-leadership habits, a coalition map of 3–5 allies, a support ecosystem that keeps you whole, and a personal wellness plan.
 4. **THE CORE IDEA** — You do not have to choose between being yourself and leading well. Authentic leadership + collective power.

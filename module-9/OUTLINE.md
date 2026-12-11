@@ -1,4 +1,4 @@
-# Module 9 (SEPTEMBER) — Executive Storytelling: Master Your Narrative
+# Module 7 (SEPTEMBER) — Executive Storytelling: Master Your Narrative
 ## MASTER OUTLINE (single source of truth)
 > Built following `_MODULE-PLAYBOOK.md`. `slides.html` (and talking-points.html when generated) are generated FROM this file so they cannot drift.
 
@@ -25,12 +25,12 @@ Turn wins into compelling stories. February covered STRATEGY (who to reach); Sep
 - Tokens: `--primary:#1A1A1A; --accent:#2A7B8C; --accent-warm:#D4A574; --text:#333; --text-light:#666; --text-muted:#999; --bg:#FAF8F5; --bg-warm:#F5F2ED; --border:#E5E0D8`.
 - Logo: `https://coachingwomenofcolor.com/logo.webp` (brightness(0) invert(1) on dark slides).
 - Title slide: dark GRADIENT only (no backdrop image → no `images/` ref to break). A CWC photo can be added later if copied into `module-9/images/` first.
-- 22 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 9 — September"**. Counter "N / 22".
+- 22 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 7 — September"**. Counter "N / 22".
 
 ---
 
 ## SLIDE-BY-SLIDE
-1. **TITLE (dark/gradient)** — "Executive Storytelling: Master Your Narrative" · Module 9 — September · lead on owning the story your work tells · meta: 12-Month Program · Coaching Women of Color.
+1. **TITLE (dark/gradient)** — "Executive Storytelling: Master Your Narrative" · Module 7 — September · lead on owning the story your work tells · meta: 12-Month Program · Coaching Women of Color.
 2. **WHY THIS MODULE** — The work doesn't speak for itself; the story you tell about it is what travels into the rooms where you're discussed. Coming off summer, turn your wins into narrative. (callout, no stats)
 3. **WHAT YOU'LL GAIN** — 4 objectives, each tied to a worksheet: (1) master 3 story structures; (2) convert wins into stories; (3) craft a 2-min Signature Story; (4) sharpen delivery.
 4. **THE CORE IDEA** — From doing the work to owning the telling. A win no one hears about doesn't travel. Your narrative is an asset you build on purpose.

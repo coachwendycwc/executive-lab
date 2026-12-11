@@ -1,4 +1,4 @@
-# Module 12 (DECEMBER) — Reclaim Your Time: Boundaries, Decisions & Your Personal Operating System
+# Module 10 (DECEMBER) — Reclaim Your Time: Boundaries, Decisions & Your Personal Operating System
 ## MASTER OUTLINE (single source of truth)
 > Built following the module playbook. `slides.html` and `talking-points.html` are generated FROM this file so they cannot drift.
 
@@ -23,13 +23,13 @@ A personal operating system: boundaries, priorities, decision frameworks. This i
 - Fonts: Source Serif 4 (headings), Inter (body). Tokens: primary #1A1A1A, accent #2A7B8C, accent-warm #D4A574, bg #FAF8F5, etc.
 - Logo: `https://coachingwomenofcolor.com/logo.webp` (brightness(0) invert(1) on dark slides).
 - Title slide: dark gradient + CWC photo backdrop `images/0B1A7947.jpg` at opacity 0.18 (same photo as module-9/10/11, for consistency).
-- 24 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 12 — December"**. Counter "N / 24". Scoped density CSS on slides 23 (takeaways) and 24 (homework/close).
-- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 12 — December" label.
+- 24 slides, keyboard + touch nav, progress bar, print CSS. Module label reads **"Module 10 — December"**. Counter "N / 24". Scoped density CSS on slides 23 (takeaways) and 24 (homework/close).
+- Body copy is em-dash-free (commas/colons); the only em dash is the brand "Module 10 — December" label.
 
 ---
 
 ## SLIDE-BY-SLIDE
-1. **TITLE (dark + cover photo)** — "Reclaim Your Time: Boundaries, Decisions & Your Personal Operating System" · Module 12 — December · lead on reclaiming time through better decisions, not more hustle · meta: Lane: Sustainability · Coaching Women of Color.
+1. **TITLE (dark + cover photo)** — "Reclaim Your Time: Boundaries, Decisions & Your Personal Operating System" · Module 10 — December · lead on reclaiming time through better decisions, not more hustle · meta: Lane: Sustainability · Coaching Women of Color.
 2. **WHY THIS MODULE** — You do not reclaim time by trying harder. Summer was about energy; this month is about decisions and systems. (names the key distinction)
 3. **WHAT YOU'LL GAIN** — 6 outcomes tied to the tools: clear boundaries, a yes/no filter, scripts to say no, a calendar that matches your priorities, a 90-day plan, and a way to keep your board warm.
 4. **THE CORE IDEA** — You do not have a time problem, you have a decisions problem. Every yes is a no to something else. Reclaim time by choosing on purpose.
